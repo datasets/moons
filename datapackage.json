@@ -230,7 +230,7 @@
           {
             "name": "inclination_deg",
             "type": "number",
-            "description": "Tilt of the orbit in degrees from the plane in inclination_plane. Over 90 means the moon goes round backwards.",
+            "description": "Tilt of the orbit in degrees from the plane in inclination_plane. Over 90 means the moon goes round backwards relative to that plane, which for Uranus is not the same as against the planet's spin.",
             "constraints": {
               "minimum": 0,
               "maximum": 180
@@ -415,8 +415,8 @@
   "views": [
     {
       "name": "moons-per-planet",
-      "title": "Saturn has 293 of the 461 known moons",
-      "description": "Known moons of each planet and of the dwarf planet Pluto. Saturn has 293, almost twice as many as all the others put together. Jupiter comes second with 115, then Uranus with 29 and Neptune with 16. Mercury and Venus have none. Most of Saturn's and Jupiter's are small, far out and still without a name.",
+      "title": "Saturn has 293 of the 461 known moons of the planets and Pluto",
+      "description": "Known moons of each planet and of the dwarf planet Pluto. Saturn has 293, almost twice as many as all the others put together. Jupiter comes second with 115, then Uranus with 29 and Neptune with 16. Mercury and Venus have none. Moons of asteroids and of other dwarf planets are not counted. Most of Saturn's and Jupiter's still have no name.",
       "resources": [
         "moons-by-planet"
       ],
@@ -518,8 +518,8 @@
     },
     {
       "name": "known-moons-since-1610",
-      "title": "The number of known moons has more than doubled since 2022",
-      "description": "Moons known by the end of each year since Galileo found Jupiter's four largest in 1610. There were 61 before better cameras began finding small, distant ones in 1997, 214 at the end of 2022 and 461 now. Saturn alone gained 128 in March 2025. Moons count from the year they were announced, where that is recorded.",
+      "title": "The planets and Pluto have 461 known moons, more than double the 214 of 2022",
+      "description": "Moons known by the end of each year since Galileo found Jupiter's four largest in 1610. There were 61 at the end of 1996, 214 at the end of 2022 and 461 now. Saturn alone gained 128 in March 2025. Moons count from the year they were announced, where that is recorded.",
       "resources": [
         "moons-by-year"
       ],

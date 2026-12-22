@@ -1,4 +1,4 @@
-There are 461 known moons in orbit around the planets and Pluto, and 247 of them were announced after the end of 2022. This dataset lists every one, with its planet, name or provisional label, the year it was found, who found it and its orbit, plus size and density for the few dozen that have been measured.
+There are 461 known moons in orbit around the planets and Pluto, and 247 of them were announced after the end of 2022. This dataset lists every one, with its planet, name or provisional label, the year it was found, who found it and its orbit, plus a size for the 46 that JPL gives one for, and a density for some of those.
 
 Updated monthly from NASA's Jet Propulsion Laboratory (JPL) (see Upkeep).
 
@@ -34,8 +34,8 @@ Moons known at the end of each year since 1610, for each planet and in total.
 
 - **Discovered is not announced.** Most of the Saturn moons dated 2004 were not announced until 2019 or later. The yearly counts use the announcement year where JPL cites a circular, and the discovery year for 62 older moons where it doesn't.
 - **The yearly counts follow today's list.** Moons that were announced and later dropped don't appear.
-- **Radius, not diameter.** Double it to get the width. Blank means JPL gives no size.
-- **Tilts are not all measured from the same plane.** Check `inclination_plane` before comparing them.
+- **Radius, not diameter.** Double it to get the width. Blank means this JPL table gives no size, not that nobody has estimated one: NASA puts Puck, a moon of Uranus, at about 150 km across.
+- **Tilts are not all measured from the same plane.** Check `inclination_plane` before comparing them. Uranus lies on its side, so a tilt over 90 degrees there doesn't mean a moon goes against the planet's spin.
 - **Labels become names.** `provisional_designation` stays the same when that happens.
 - **Planets and Pluto only.** Moons of asteroids and other dwarf planets are not here.
 
@@ -43,7 +43,7 @@ Moons known at the end of each year since 1610, for each planet and in total.
 
 Source: NASA/JPL Solar System Dynamics, retrieved 23 December 2026: [discovery circumstances](https://ssd.jpl.nasa.gov/sats/discovery.html), [physical parameters](https://ssd.jpl.nasa.gov/sats/phys_par/) and [mean orbital elements](https://ssd.jpl.nasa.gov/sats/elem/). The pages as downloaded are in [`archive/`](https://github.com/datasets/moons/tree/main/archive). The total matches the 461 on [NASA's own moon page](https://science.nasa.gov/solar-system/moons/facts/), dated October 2026. Announcement dates come partly from the [Central Bureau for Astronomical Telegrams](https://www.cbat.eps.harvard.edu/iauc/RecentIAUCs.html).
 
-Licence: public domain. JPL's [FAQ](https://ssd.jpl.nasa.gov/faq.html) says "No permissions are needed. The data provided on this site are considered public domain." It asks for a citation. Use does not imply endorsement by NASA, Caltech or JPL.
+Licence: public domain. JPL's [FAQ](https://ssd.jpl.nasa.gov/faq.html) says "No permissions are needed. The data provided on this site are considered public domain." It recommends a citation. Use does not imply endorsement by NASA, Caltech or JPL.
 
 Changes made by DataHub: the three tables are joined, Earth's Moon is added to JPL's discovery list, two names misspelled in the orbit table are matched up, and one of two orbits given for Uranus's moon Puck is kept.
 
