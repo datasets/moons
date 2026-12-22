@@ -1,0 +1,462 @@
+moon,planet,name,provisional_designation,iau_number,year_discovered,year_confirmed,year_announced,discoverers,reference,jpl_code,radius_km,radius_uncertainty_km,density_g_cm3,density_uncertainty_g_cm3,gm_km3_s2,distance_km,orbital_period_days,eccentricity,inclination_deg,inclination_plane
+Moon,Earth,Moon,,,,,,,,301,1737.4,0.1,3.344,0.001,4902.800,384400,27.322,0.0554,5.16,ecliptic
+Phobos,Mars,Phobos,,I,1877,,,A. Hall,IAU WGPSN,401,11.08,0.04,1.872,0.076,0.0007087,9375,0.3187,0.015,1.1,Laplace
+Deimos,Mars,Deimos,,II,1877,,,A. Hall,IAU WGPSN,402,6.2,0.24,1.471,0.166,0.0000962,23457,1.2625,0.000,1.8,Laplace
+Io,Jupiter,Io,,I,1610,,,Galileo,IAU WGPSN,501,1821.49,0.50,3.5276,0.0029,5959.91547,421800,1.762732,0.004,0.0,Laplace
+Europa,Jupiter,Europa,,II,1610,,,Galileo,IAU WGPSN,502,1560.80,0.30,3.0130,0.0017,3202.71210,671100,3.525463,0.009,0.5,Laplace
+Ganymede,Jupiter,Ganymede,,III,1610,,,Galileo,IAU WGPSN,503,2631.20,1.70,1.9416,0.0038,9887.83275,1070400,7.155588,0.001,0.2,Laplace
+Callisto,Jupiter,Callisto,,IV,1610,,,Galileo,IAU WGPSN,504,2410.30,1.50,1.8340,0.0034,7179.28340,1882700,16.690440,0.007,0.3,Laplace
+Amalthea,Jupiter,Amalthea,,V,1892,,,E.E. Barnard,IAU WGPSN,505,83.50,3.00,1.0111,0.1213,0.16456,181400,0.499918,0.003,0.4,Laplace
+Himalia,Jupiter,Himalia,,VI,1904,,,C.D. Perrine,IAU WGPSN,506,85.00,10.00,0.8827,0.4580,0.15155,11439000,249.9090,0.160,28.4,ecliptic
+Elara,Jupiter,Elara,,VII,1905,,,C.D. Perrine,IAU WGPSN,507,,,,,,11710700,258.8861,0.212,27.8,ecliptic
+Pasiphae,Jupiter,Pasiphae,,VIII,1908,,,P.J. Melotte,IAU WGPSN,508,,,,,,23463200,734.4215,0.412,148.3,ecliptic
+Sinope,Jupiter,Sinope,,IX,1914,,,S.B. Nicholson,IAU WGPSN,509,,,,,,23679300,744.5951,0.262,157.3,ecliptic
+Lysithea,Jupiter,Lysithea,,X,1938,,,S.B. Nicholson,IAU WGPSN,510,,,,,,11699100,258.5035,0.117,27.7,ecliptic
+Carme,Jupiter,Carme,,XI,1938,,,S.B. Nicholson,IAU WGPSN,511,,,,,,23139200,719.2806,0.261,164.6,ecliptic
+Ananke,Jupiter,Ananke,,XII,1951,,,S.B. Nicholson,IAU WGPSN,512,,,,,,21029500,623.1097,0.238,147.6,ecliptic
+Leda,Jupiter,Leda,,XIII,1974,,,C.T. Kowal,IAU WGPSN,513,,,,,,11145200,240.3264,0.162,28.2,ecliptic
+Thebe,Jupiter,Thebe,S/1979 J2,XIV,1979,,,Voyager Science Team,IAU WGPSN,514,49.30,4.00,0.9000,0.4327,0.03015,221900,0.676105,0.018,1.1,Laplace
+Adrastea,Jupiter,Adrastea,S/1979 J1,XV,1979,,,Voyager Science Team,IAU WGPSN,515,8.20,4.00,0.9018,1.8507,0.00014,129000,0.298260,0.000,0.0,Laplace
+Metis,Jupiter,Metis,S/1979 J3,XVI,1979,,,Voyager Science Team,IAU WGPSN,516,21.50,4.00,0.9002,0.7642,0.00250,128000,0.294779,0.000,0.0,Laplace
+Callirrhoe,Jupiter,Callirrhoe,S/1999 J1,XVII,1999,,2000,"J.V. Scotti, T.B. Spahr, R.S. McMillan, J.A. Larsen, J. Montani, A.E. Gleason, T. Gehrels",IAUC 7460,517,,,,,,23789400,749.7910,0.290,144.9,ecliptic
+Themisto,Jupiter,Themisto,S/1975 J1 = S/2000 J1,XVIII,1975,2000,2000,"C.T. Kowal, E. Roemer (1975), S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier (2000)",IAUC 7525,518,,,,,,7397000,129.9681,0.257,44.3,ecliptic
+Megaclite,Jupiter,Megaclite,S/2000 J8,XIX,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,519,,,,,,23640100,742.7715,0.421,149.9,ecliptic
+Taygete,Jupiter,Taygete,S/2000 J9,XX,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,520,,,,,,23103400,717.5917,0.257,164.7,ecliptic
+Chaldene,Jupiter,Chaldene,S/2000 J10,XXI,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,521,,,,,,22926300,709.3625,0.261,164.7,ecliptic
+Harpalyke,Jupiter,Harpalyke,S/2000 J5,XXII,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,522,,,,,,20887500,616.7833,0.239,147.8,ecliptic
+Kalyke,Jupiter,Kalyke,S/2000 J2,XXIII,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,523,,,,,,23298000,726.7007,0.261,164.7,ecliptic
+Iocaste,Jupiter,Iocaste,S/2000 J3,XXIV,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,524,,,,,,21062300,624.5479,0.223,148.7,ecliptic
+Erinome,Jupiter,Erinome,S/2000 J4,XXV,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,525,,,,,,23027200,714.0542,0.272,164.3,ecliptic
+Isonoe,Jupiter,Isonoe,S/2000 J6,XXVI,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,526,,,,,,22976300,711.6604,0.249,164.9,ecliptic
+Praxidike,Jupiter,Praxidike,S/2000 J7,XXVII,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y.R. Fernandez, G. Magnier",IAUC 7555,527,,,,,,20931100,618.7229,0.245,148.2,ecliptic
+Autonoe,Jupiter,Autonoe,S/2001 J1,XXVIII,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,528,,,,,,23785200,749.6097,0.326,150.7,ecliptic
+Thyone,Jupiter,Thyone,S/2001 J2,XXIX,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,529,,,,,,20972700,620.5875,0.235,147.6,ecliptic
+Hermippe,Jupiter,Hermippe,S/2001 J3,XXX,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,530,,,,,,21103600,626.3799,0.220,150.2,ecliptic
+Aitne,Jupiter,Aitne,S/2001 J11,XXXI,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,531,,,,,,23059400,715.5396,0.273,164.5,ecliptic
+Eurydome,Jupiter,Eurydome,S/2001 J4,XXXII,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,532,,,,,,22894500,707.8569,0.287,148.9,ecliptic
+Euanthe,Jupiter,Euanthe,S/2001 J7,XXXIII,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,533,,,,,,20822900,613.9278,0.243,148.1,ecliptic
+Euporie,Jupiter,Euporie,S/2001 J10,XXXIV,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,534,,,,,,19261900,546.1778,0.148,145.5,ecliptic
+Orthosie,Jupiter,Orthosie,S/2001 J9,XXXV,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,535,,,,,,20897800,617.2347,0.294,144.2,ecliptic
+Sponde,Jupiter,Sponde,S/2001 J5,XXXVI,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,536,,,,,,23538700,737.9542,0.323,149.4,ecliptic
+Kale,Jupiter,Kale,S/2001 J8,XXXVII,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,537,,,,,,23047800,715.0160,0.262,164.6,ecliptic
+Pasithee,Jupiter,Pasithee,S/2001 J6,XXXVIII,2001,,2002,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2002-J54,538,,,,,,22840800,705.4090,0.274,164.5,ecliptic
+Hegemone,Jupiter,Hegemone,S/2003 J8,XXXIX,2003,,2003,S.S. Sheppard,IAUC 8088,539,,,,,,23342600,728.7743,0.357,152.5,ecliptic
+Mneme,Jupiter,Mneme,S/2003 J21,XL,2003,,2003,"B. Gladman, L. Allen",IAUC 8138,540,,,,,,20815800,613.6104,0.240,147.8,ecliptic
+Aoede,Jupiter,Aoede,S/2003 J7,XLI,2003,,2003,S.S. Sheppard,IAUC 8087,541,,,,,,23773100,749.0708,0.437,155.7,ecliptic
+Thelxinoe,Jupiter,Thelxinoe,S/2003 J22,XLII,2003,,2004,S.S. Sheppard,IAUC 8276,542,,,,,,20972300,620.5458,0.229,150.7,ecliptic
+Arche,Jupiter,Arche,S/2002 J1,XLIII,2002,,2002,S.S. Sheppard,IAUC 8035,543,,,,,,23093200,717.1056,0.263,164.5,ecliptic
+Kallichore,Jupiter,Kallichore,S/2003 J11,XLIV,2003,,2003,S.S. Sheppard,IAUC 8089,544,,,,,,23017100,713.5931,0.253,164.7,ecliptic
+Helike,Jupiter,Helike,S/2003 J6,XLV,2003,,2003,S.S. Sheppard,IAUC 8087,545,,,,,,20911400,617.8625,0.155,154.4,ecliptic
+Carpo,Jupiter,Carpo,S/2003 J20,XLVI,2003,,2003,S.S. Sheppard,IAUC 8125,546,,,,,,17039500,454.4000,0.415,53.3,ecliptic
+Eukelade,Jupiter,Eukelade,S/2003 J1,XLVII,2003,,2003,S.S. Sheppard,IAUC 8087,547,,,,,,23062400,715.6868,0.274,164.7,ecliptic
+Cyllene,Jupiter,Cyllene,S/2003 J13,XLVIII,2003,,2003,S.S. Sheppard,IAUC 8116,548,,,,,,23650000,743.2062,0.421,146.8,ecliptic
+Kore,Jupiter,Kore,S/2003 J14,XLIX,2003,,2003,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8116,549,,,,,,24203300,769.4229,0.338,141.7,ecliptic
+Herse,Jupiter,Herse,S/2003 J17,L,2003,,2003,"B. Gladman, J. Kavelaars, J.-M. Petit, and L. Allen",IAUC 8116,550,,,,,,23146700,719.6264,0.258,164.4,ecliptic
+S/2010 J1,Jupiter,,S/2010 J1,LI,2010,,2011,"R. Jacobson, M. Brozovic, B. Gladman, M. Alexandersen",IAUC 9222,551,,,,,,23185600,721.4257,0.256,164.5,ecliptic
+S/2010 J2,Jupiter,,S/2010 J2,LII,2010,,2011,C. Veillet,IAUC 9222,552,,,,,,20786900,612.3507,0.244,148.0,ecliptic
+Dia,Jupiter,Dia,S/2000 J11,LIII,2000,,2001,"S.S. Sheppard, D.C. Jewitt, Y. Fernandez, G. Magnier",IAUC 7555,553,,,,,,12257900,277.2472,0.232,29.1,ecliptic
+S/2016 J1,Jupiter,,S/2016 J1,LIV,2016,,2017,S.S. Sheppard,MPEC 2017-L08,554,,,,,,20796700,612.7812,0.245,145.1,ecliptic
+S/2003 J18,Jupiter,,S/2003 J18,LV,2003,,2003,B. Gladman,IAUC 8116,555,,,,,,20332800,592.3333,0.102,145.7,ecliptic
+S/2011 J2,Jupiter,,S/2011 J2,LVI,2011,,2012,S.S. Sheppard,CBET 3002/IAUC 9252,556,,,,,,22903400,708.2931,0.358,151.7,ecliptic
+Eirene,Jupiter,Eirene,S/2003 J5,LVII,2003,,2003,"S.S. Sheppard, D.C. Jewitt, and J. Kleyna",IAUC 8087,557,,,,,,23051300,715.1910,0.263,164.7,ecliptic
+Philophrosyne,Jupiter,Philophrosyne,S/2003 J15,LVIII,2003,,2003,"S.S. Sheppard, D.C. Jewitt, and J. Kleyna",IAUC 8116,558,,,,,,22600200,694.2042,0.221,146.1,ecliptic
+S/2017 J1,Jupiter,,S/2017 J1,LIX,2017,,2017,S.S. Sheppard,MPEC 2017-L47,559,,,,,,23739600,747.4382,0.321,145.6,ecliptic
+Eupheme,Jupiter,Eupheme,S/2003 J3,LX,2003,,2003,"S.S. Sheppard, D.C. Jewitt, and J. Kleyna",IAUC 8087,560,,,,,,20763400,611.3160,0.234,147.9,ecliptic
+S/2003 J19,Jupiter,,S/2003 J19,LXI,2003,,2003,B. Gladman,IAUC 8125,561,,,,,,23153100,719.9222,0.264,164.6,ecliptic
+Valetudo,Jupiter,Valetudo,S/2016 J2,LXII,2016,,2018,S.S. Sheppard,MPEC 2018-O09,562,,,,,,18690100,522.0743,0.217,34.5,ecliptic
+S/2017 J2,Jupiter,,S/2017 J2,LXIII,2017,,2018,S.S. Sheppard,MPEC 2018-O10,563,,,,,,22949600,710.4208,0.270,164.5,ecliptic
+S/2017 J3,Jupiter,,S/2017 J3,LXIV,2017,,2018,S.S. Sheppard,MPEC 2018-O11,564,,,,,,20936500,618.9653,0.238,147.9,ecliptic
+Pandia,Jupiter,Pandia,S/2017 J4,LXV,2017,,2018,S.S. Sheppard,MPEC 2018-O12,565,,,,,,11479600,251.2319,0.178,28.9,ecliptic
+S/2017 J5,Jupiter,,S/2017 J5,LXVI,2017,,2018,S.S. Sheppard,MPEC 2018-O13,566,,,,,,23202000,722.1972,0.261,164.7,ecliptic
+S/2017 J6,Jupiter,,S/2017 J6,LXVII,2017,,2018,S.S. Sheppard,MPEC 2018-O14,567,,,,,,23251200,724.4688,0.333,149.6,ecliptic
+S/2017 J7,Jupiter,,S/2017 J7,LXVIII,2017,,2018,S.S. Sheppard,MPEC 2018-O15,568,,,,,,20960400,620.0167,0.235,147.4,ecliptic
+S/2017 J8,Jupiter,,S/2017 J8,LXIX,2017,,2018,S.S. Sheppard,MPEC 2018-O16,569,,,,,,22819600,704.4181,0.259,164.8,ecliptic
+S/2017 J9,Jupiter,,S/2017 J9,LXX,2017,,2018,S.S. Sheppard,MPEC 2018-O17,570,,,,,,21764200,656.0479,0.197,155.4,ecliptic
+Ersa,Jupiter,Ersa,S/2018 J1,LXXI,2018,,2018,S.S. Sheppard,MPEC 2018-O18,571,,,,,,11399400,248.6153,0.117,29.0,ecliptic
+S/2011 J1,Jupiter,,S/2011 J1,LXXII,2011,,2012,S.S. Sheppard,CBET 3002/IAUC 9252,572,,,,,,23120800,718.4153,0.269,164.7,ecliptic
+S/2003 J2,Jupiter,,S/2003 J2,LXXIII,2003,,2003,S.S. Sheppard,IAUC 8087,55501,,,,,,20992900,621.4715,0.225,150.1,ecliptic
+S/2003 J4,Jupiter,,S/2003 J4,,2003,,2003,S.S. Sheppard,IAUC 8087,55502,,,,,,22922300,709.1229,0.327,148.3,ecliptic
+S/2003 J9,Jupiter,,S/2003 J9,,2003,,2003,S.S. Sheppard,IAUC 8089,55503,,,,,,23195100,721.8792,0.268,164.7,ecliptic
+S/2003 J10,Jupiter,,S/2003 J10,,2003,,2003,S.S. Sheppard,IAUC 8089,55504,,,,,,23384400,730.7375,0.257,164.6,ecliptic
+S/2003 J12,Jupiter,,S/2003 J12,,2003,,2003,S.S. Sheppard,IAUC 8089,55505,,,,,,20959300,619.9611,0.235,150.0,ecliptic
+S/2003 J16,Jupiter,,S/2003 J16,,2003,,2003,B. Gladman,IAUC 8116,55506,,,,,,20877500,616.3444,0.238,147.8,ecliptic
+S/2003 J23,Jupiter,,S/2003 J23,,2003,,2004,S.S. Sheppard,IAUC 8281,55507,,,,,,23824000,751.3993,0.306,144.4,ecliptic
+S/2003 J24,Jupiter,,S/2003 J24,,2003,,2021,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, B.J. Gladman, C. Veillet",MPEC 2021-V333,55508,,,,,,22882400,707.3347,0.263,164.6,ecliptic
+S/2010 J3,Jupiter,,S/2010 J3,,2010,,2026,S.S. Sheppard,MPEC 2026-G43,55531,,,,,,23862900,753.2771,0.313,148.3,ecliptic
+S/2010 J4,Jupiter,,S/2010 J4,,2010,,2026,S.S. Sheppard,MPEC 2026-G48,55532,,,,,,22793400,703.1938,0.278,164.6,ecliptic
+S/2010 J5,Jupiter,,S/2010 J5,,2010,,2026,"E. J. Ashton, M. Beaudoin, B. J. Gladman, S. Deen",MPEC 2026-G65,55533,,,,,,23581000,739.9875,0.257,164.6,ecliptic
+S/2010 J6,Jupiter,,S/2010 J6,,2010,,2026,S.S. Sheppard,MPEC 2026-G66,55534,,,,,,21489800,643.6715,0.297,149.9,ecliptic
+S/2011 J3,Jupiter,,S/2011 J3,,2011,,2022,S.S. Sheppard,MPEC 2022-Y69,55509,,,,,,11716800,259.0875,0.192,27.6,ecliptic
+S/2011 J4,Jupiter,,S/2011 J4,,2011,,2026,S.S. Sheppard,MPEC 2026-F09,55527,,,,,,11104600,239.0521,0.128,28.5,ecliptic
+S/2011 J5,Jupiter,,S/2011 J5,,2011,,2026,S.S. Sheppard,MPEC 2026-F12,55530,,,,,,23527800,737.4646,0.251,164.6,ecliptic
+S/2011 J6,Jupiter,,S/2011 J6,,2011,,2026,S.S. Sheppard,MPEC 2026-G44,55535,,,,,,23238700,723.9340,0.261,164.9,ecliptic
+S/2016 J3,Jupiter,,S/2016 J3,,2016,,2023,S.S. Sheppard,MPEC 2023-A13,55518,,,,,,22719300,699.7583,0.251,164.6,ecliptic
+S/2016 J4,Jupiter,,S/2016 J4,,2016,,2023,S.S. Sheppard,MPEC 2023-B96,55519,,,,,,23113900,718.0382,0.294,147.1,ecliptic
+S/2017 J10,Jupiter,,S/2017 J10,,2017,,2025,S.S. Sheppard,MPEC 2025-H210,55525,,,,,,21075800,625.1493,0.209,145.1,ecliptic
+S/2017 J11,Jupiter,,S/2017 J11,,2017,,2025,S.S. Sheppard,MPEC 2025-H211,55526,,,,,,22991300,712.3826,0.268,164.8,ecliptic
+S/2017 J12,Jupiter,,S/2017 J12,,2017,,2026,S.S. Sheppard,MPEC 2026-G45,55536,,,,,,23270500,725.3986,0.257,164.8,ecliptic
+S/2017 J13,Jupiter,,S/2017 J13,,2017,,2026,S.S. Sheppard,MPEC 2026-G46,55537,,,,,,22842700,705.4972,0.277,164.5,ecliptic
+S/2017 J14,Jupiter,,S/2017 J14,,2017,,2026,S.S. Sheppard,MPEC 2026-G47,55538,,,,,,23412500,732.0424,0.436,142.7,ecliptic
+S/2017 J15,Jupiter,,S/2017 J15,,2017,,2026,S.S. Sheppard,MPEC 2026-G49,55539,,,,,,23170300,720.6535,0.232,149.2,ecliptic
+S/2017 J16,Jupiter,,S/2017 J16,,2017,,2026,S.S. Sheppard,MPEC 2026-G50,55540,,,,,,23007800,713.1292,0.268,164.7,ecliptic
+S/2017 J17,Jupiter,,S/2017 J17,,2017,,2026,S.S. Sheppard,MPEC 2026-G51,55541,,,,,,11776100,261.0660,0.164,29.0,ecliptic
+S/2017 J18,Jupiter,,S/2017 J18,,2017,,2026,S.S. Sheppard,MPEC 2026-G52,55542,,,,,,22923800,709.2396,0.254,164.9,ecliptic
+S/2018 J2,Jupiter,,S/2018 J2,,2018,,2022,S.S. Sheppard,MPEC 2022-Y68,55510,,,,,,11419700,249.2750,0.152,28.3,ecliptic
+S/2018 J3,Jupiter,,S/2018 J3,,2018,,2023,S.S. Sheppard,MPEC 2023-B38,55511,,,,,,23400200,731.4875,0.268,164.9,ecliptic
+S/2018 J4,Jupiter,,S/2018 J4,,2018,,2023,S.S. Sheppard,MPEC 2023-B51,55520,,,,,,16328500,426.2646,0.177,50.2,ecliptic
+S/2018 J5,Jupiter,,S/2018 J5,,2018,,2026,S.S. Sheppard,MPEC 2026-F10,55528,,,,,,23269900,725.3785,0.261,164.9,ecliptic
+S/2021 J1,Jupiter,,S/2021 J1,,2021,,2023,S.S. Sheppard,MPEC 2023-A14,55512,,,,,,20954700,619.7687,0.228,150.5,ecliptic
+S/2021 J2,Jupiter,,S/2021 J2,,2021,,2023,S.S. Sheppard,MPEC 2023-B37,55513,,,,,,20926600,618.5028,0.242,148.1,ecliptic
+S/2021 J3,Jupiter,,S/2021 J3,,2021,,2023,S.S. Sheppard,MPEC 2023-B39,55514,,,,,,20776600,611.8736,0.239,147.9,ecliptic
+S/2021 J4,Jupiter,,S/2021 J4,,2021,,2023,S.S. Sheppard,MPEC 2023-B40,55515,,,,,,23019700,713.7056,0.265,164.6,ecliptic
+S/2021 J5,Jupiter,,S/2021 J5,,2021,,2023,"S.S. Sheppard, D.J. Tholen, C. Trujillo",MPEC 2023-B41,55516,,,,,,23414600,732.1528,0.272,164.9,ecliptic
+S/2021 J6,Jupiter,,S/2021 J6,,2021,,2023,"S.S. Sheppard, D.J. Tholen, C. Trujillo",MPEC 2023-B50,55517,,,,,,22870400,706.7653,0.271,164.9,ecliptic
+S/2021 J7,Jupiter,,S/2021 J7,,2021,,2026,S.S. Sheppard,MPEC 2026-G67,55543,,,,,,23305900,727.0104,0.253,149.4,ecliptic
+S/2021 J8,Jupiter,,S/2021 J8,,2021,,2026,"S.S. Sheppard, D.J. Tholen, C. Trujillo",MPEC 2026-G73,55544,,,,,,20978900,620.8486,0.243,147.1,ecliptic
+S/2022 J1,Jupiter,,S/2022 J1,,2022,,2023,S.S. Sheppard,MPEC 2023-D44,55521,,,,,,22744700,700.9333,0.257,164.5,ecliptic
+S/2022 J2,Jupiter,,S/2022 J2,,2022,,2023,S.S. Sheppard,MPEC 2023-D45,55522,,,,,,23073400,716.2104,0.263,164.7,ecliptic
+S/2022 J3,Jupiter,,S/2022 J3,,2022,,2023,S.S. Sheppard,MPEC 2023-D46,55523,,,,,,21015100,622.4361,0.248,148.1,ecliptic
+S/2024 J1,Jupiter,,S/2024 J1,,2024,,2026,"S.S. Sheppard, D.J. Tholen",MPEC 2026-F11,55529,,,,,,23462100,734.3764,0.273,164.7,ecliptic
+Mimas,Saturn,Mimas,,I,1789,,,W. Herschel,IAU WGPSN,601,198.20,0.40,1.1501,0.0070,2.50349,186000,0.942422,0.020,1.6,Laplace
+Enceladus,Saturn,Enceladus,,II,1789,,,W. Herschel,IAU WGPSN,602,252.10,0.20,1.6097,0.0038,7.21037,238400,1.370218,0.005,0.0,Laplace
+Tethys,Saturn,Tethys,,III,1684,,,G.D. Cassini,IAU WGPSN,603,531.10,0.60,0.9840,0.0033,41.21353,295000,1.887802,0.001,1.1,Laplace
+Dione,Saturn,Dione,,IV,1684,,,G.D. Cassini,IAU WGPSN,604,561.40,0.40,1.4781,0.0032,73.11607,377700,2.736916,0.002,0.0,Laplace
+Rhea,Saturn,Rhea,,V,1672,,,G.D. Cassini,IAU WGPSN,605,763.50,0.60,1.2372,0.0029,153.94175,527200,4.517503,0.001,0.3,Laplace
+Titan,Saturn,Titan,,VI,1655,,,C. Huygens,IAU WGPSN,606,2574.76,0.02,1.8814,0.0001,8978.13710,1221900,15.945448,0.029,0.3,Laplace
+Hyperion,Saturn,Hyperion,,VII,1848,,,"W.C Bond, G.P. Bond, W. Lassell",IAU WGPSN,607,135.00,4.00,0.5386,0.0479,0.37049,1481500,21.276658,0.105,0.6,Laplace
+Iapetus,Saturn,Iapetus,,VIII,1671,,,G.D. Cassini,IAU WGPSN,608,734.30,2.80,1.0887,0.0125,120.51511,3561700,79.331002,0.028,7.6,Laplace
+Phoebe,Saturn,Phoebe,,IX,1898,,,W.H. Pickering,IAU WGPSN,609,106.50,0.70,1.6428,0.0326,0.55479,12929400,550.303910,0.164,175.2,Laplace
+Janus,Saturn,Janus,S/1980 S1,X,1966,1980,,"A. Dollfus (1966), D. Pascu (1980)",IAU WGPSN,610,89.2,0.8,0.6381,0.0172,0.12662,151500,0.697353,0.007,0.2,Laplace
+Epimetheus,Saturn,Epimetheus,S/1980 S3,XI,1977,1980,,"J. Fountain, S. Larson (1977), D. Cruikshank (1980)",IAU WGPSN,611,58.2,1.2,0.6375,0.0394,0.03514,151400,0.697012,0.020,0.3,Laplace
+Helene,Saturn,Helene,S/1980 S6,XII,1980,,,P. Laques and J. Lecacheux,IAU WGPSN,612,18.00,0.40,0.2918,0.0217,0.00048,377600,2.736916,0.007,0.2,Laplace
+Telesto,Saturn,Telesto,S/1980 S13,XIII,1980,,,"B.A. Smith, H. Reitsema, S.M. Larson, J. Fountain",IAU WGPSN,613,,,,,,295000,1.887802,0.001,1.2,Laplace
+Calypso,Saturn,Calypso,S/1980 S25,XIV,1980,,,"D. Pascu, P.K. Seidelmann, W. Baum, D. Currie",IAU WGPSN,614,,,,,,295000,1.887803,0.001,1.5,Laplace
+Atlas,Saturn,Atlas,S/1980 S28,XV,1980,,,Voyager Science Team,IAU WGPSN,615,15.1,0.8,0.3850,0.0613,0.00037,137700,0.604602,0.001,0.0,Laplace
+Prometheus,Saturn,Prometheus,S/1980 S27,XVI,1980,,,Voyager Science Team,IAU WGPSN,616,43.1,1.2,0.4784,0.0400,0.01071,139400,0.615878,0.002,0.0,Laplace
+Pandora,Saturn,Pandora,S/1980 S26,XVII,1980,,,Voyager Science Team,IAU WGPSN,617,40.6,1.5,0.4948,0.0549,0.00926,141700,0.631369,0.004,0.0,Laplace
+Pan,Saturn,Pan,S/1981 S13,XVIII,1990,,,M.R. Showalter,IAU WGPSN,618,14.0,1.2,0.3650,0.2052,0.00028,133600,0.575051,0.000,0.0,Laplace
+Ymir,Saturn,Ymir,S/2000 S1,XIX,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7512,619,,,,,,22955600,1298.6819,0.338,172.3,ecliptic
+Paaliaq,Saturn,Paaliaq,S/2000 S2,XX,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7512,620,,,,,,14997700,685.7153,0.378,48.5,ecliptic
+Tarvos,Saturn,Tarvos,S/2000 S4,XXI,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7513,621,,,,,,18216600,917.9840,0.522,37.8,ecliptic
+Ijiraq,Saturn,Ijiraq,S/2000 S6,XXII,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7521,622,,,,,,11344700,451.1201,0.293,49.2,ecliptic
+Suttungr,Saturn,Suttungr,S/2000 S12,XXIII,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7548,623,,,,,,19391900,1008.2451,0.116,175.7,ecliptic
+Kiviuq,Saturn,Kiviuq,S/2000 S5,XXIV,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7521,624,,,,,,11307400,448.9076,0.275,48.0,ecliptic
+Mundilfari,Saturn,Mundilfari,S/2000 S9,XXV,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7538,625,,,,,,18588200,946.2903,0.211,167.1,ecliptic
+Albiorix,Saturn,Albiorix,S/2000 S11,XXVI,2000,,2000,M. Holman,IAUC 7545,626,,,,,,16329200,779.0701,0.482,36.8,ecliptic
+Skathi,Saturn,Skathi,S/2000 S8,XXVII,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7538,627,,,,,,15575400,725.7313,0.281,151.6,ecliptic
+Erriapus,Saturn,Erriapus,S/2000 S10,XXVIII,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7539,628,,,,,,17506900,864.9236,0.475,37.1,ecliptic
+Siarnaq,Saturn,Siarnaq,S/2000 S3,XXIX,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7513,629,,,,,,17881100,892.6799,0.308,47.8,ecliptic
+Thrymr,Saturn,Thrymr,S/2000 S7,XXX,2000,,2000,"B. Gladman, J. Kavelaars, J.-M. Petit, H. Scholl, M. Holman, B.G. Marsden, P. Nicholson, J.A. Burns",IAUC 7538,630,,,,,,20330500,1082.2292,0.467,175.0,ecliptic
+Narvi,Saturn,Narvi,S/2003 S1,XXXI,2003,,2003,"S.S. Sheppard, D.C. Jewitt, and J. Kleyna",IAUC 8116,631,,,,,,19285000,999.9417,0.441,142.2,ecliptic
+Methone,Saturn,Methone,S/2004 S1,XXXII,2004,,2004,Cassini Imaging Science Team,IAUC 8389,632,,,,,,194700,1.009549,0.002,0.0,Laplace
+Pallene,Saturn,Pallene,S/2004 S2,XXXIII,2004,,2004,Cassini Imaging Science Team,IAUC 8389,633,,,,,,212300,1.156059,0.004,0.2,Laplace
+Polydeuces,Saturn,Polydeuces,S/2004 S5,XXXIV,2004,,2004,Cassini Imaging Science Team,IAUC 8432,634,,,,,,377600,2.736916,0.019,0.2,Laplace
+Daphnis,Saturn,Daphnis,S/2005 S1,XXXV,2005,,2005,Cassini Imaging Science Team,IAUC 8524,635,,,,,,136500,0.594080,0.000,0.0,Laplace
+Aegir,Saturn,Aegir,S/2004 S10,XXXVI,2004,,2005,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8523,636,,,,,,20664400,1109.1278,0.255,166.1,ecliptic
+Bebhionn,Saturn,Bebhionn,S/2004 S11,XXXVII,2004,,2005,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8523,637,,,,,,17027300,829.6437,0.459,38.6,ecliptic
+Bergelmir,Saturn,Bergelmir,S/2004 S15,XXXVIII,2004,,2005,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8523,638,,,,,,19268100,998.6187,0.145,158.8,ecliptic
+Bestla,Saturn,Bestla,S/2004 S18,XXXIX,2004,,2005,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8523,639,,,,,,20337800,1082.9444,0.486,138.3,ecliptic
+Farbauti,Saturn,Farbauti,S/2004 S9,XL,2004,,2005,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8523,640,,,,,,20290700,1079.1243,0.249,156.2,ecliptic
+Fenrir,Saturn,Fenrir,S/2004 S16,XLI,2004,,2005,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8523,641,,,,,,22330800,1245.9215,0.137,164.5,ecliptic
+Fornjot,Saturn,Fornjot,S/2004 S8,XLII,2004,,2005,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8523,642,,,,,,24936800,1470.3618,0.213,170.0,ecliptic
+Hati,Saturn,Hati,S/2004 S14,XLIII,2004,,2005,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8523,643,,,,,,19695000,1032.0236,0.372,165.4,ecliptic
+Hyrrokkin,Saturn,Hyrrokkin,S/2004 S19,XLIV,2004,,2006,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8727,644,,,,,,18340900,927.4569,0.336,149.9,ecliptic
+Kari,Saturn,Kari,S/2006 S2,XLV,2006,,2006,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8727,645,,,,,,22032100,1220.9757,0.469,153.0,ecliptic
+Loge,Saturn,Loge,S/2006 S5,XLVI,2006,,2006,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8727,646,,,,,,22919200,1295.5243,0.191,168.1,ecliptic
+Skoll,Saturn,Skoll,S/2006 S8,XLVII,2006,,2006,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8727,647,,,,,,17623400,873.5736,0.463,159.4,ecliptic
+Surtur,Saturn,Surtur,S/2006 S7,XLVIII,2006,,2006,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8727,648,,,,,,22748000,1281.1396,0.448,168.4,ecliptic
+Anthe,Saturn,Anthe,S/2007 S4,XLIX,2007,,2007,Cassini Imaging Science Team,IAUC 8857,649,,,,,,198100,1.038898,0.002,0.0,Laplace
+Jarnsaxa,Saturn,Jarnsaxa,S/2006 S6,L,2006,,2006,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8727,650,,,,,,19273500,999.1271,0.218,163.0,ecliptic
+Greip,Saturn,Greip,S/2006 S4,LI,2006,,2006,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8727,651,,,,,,18380000,930.4389,0.317,174.2,ecliptic
+Tarqeq,Saturn,Tarqeq,S/2007 S1,LII,2007,,2007,"S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8836,652,,,,,,17751000,882.8514,0.144,48.7,ecliptic
+Aegaeon,Saturn,Aegaeon,S/2008 S1,LIII,2008,,2009,Cassini Imaging Science Team,IAUC 9023,653,,,,,,167500,0.808115,0.000,0.0,Laplace
+Gridr,Saturn,Gridr,S/2004 S20,LIV,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T126,654,,,,,,19250600,997.3319,0.187,163.9,ecliptic
+Angrboda,Saturn,Angrboda,S/2004 S22,LV,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T128,655,,,,,,20591500,1103.1986,0.216,177.7,ecliptic
+Skrymir,Saturn,Skrymir,S/2004 S23,LVI,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T129,656,,,,,,21447400,1172.7215,0.437,175.6,ecliptic
+Gerd,Saturn,Gerd,S/2004 S25,LVII,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T132,657,,,,,,20947500,1131.9062,0.517,174.4,ecliptic
+S/2004 S26,Saturn,,S/2004 S26,LVIII,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T133,658,,,,,,26097500,1574.2535,0.147,172.9,ecliptic
+Eggther,Saturn,Eggther,S/2004 S27,LIX,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T134,659,,,,,,19844600,1043.8035,0.157,165.0,ecliptic
+S/2004 S29,Saturn,,S/2004 S29,LX,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T136,660,,,,,,17063900,832.2736,0.485,38.6,ecliptic
+Beli,Saturn,Beli,S/2004 S30,LXI,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T137,661,,,,,,20703700,1112.2687,0.087,158.9,ecliptic
+Gunnlod,Saturn,Gunnlod,S/2004 S32,LXII,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T154,662,,,,,,21141800,1147.7354,0.251,160.4,ecliptic
+Thiazzi,Saturn,Thiazzi,S/2004 S33,LXIII,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T155,663,,,,,,23577500,1351.8319,0.511,158.8,ecliptic
+S/2004 S34,Saturn,,S/2004 S34,LXIV,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T156,664,,,,,,24145800,1400.9299,0.279,168.3,ecliptic
+Alvaldi,Saturn,Alvaldi,S/2004 S35,LXV,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T157,665,,,,,,21993800,1217.8042,0.238,177.4,ecliptic
+Geirrod,Saturn,Geirrod,S/2004 S38,LXVI,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T160,666,,,,,,22259400,1240.0465,0.539,154.4,ecliptic
+S/2004 S7,Saturn,,S/2004 S7,LXVII,2005,,2005,"D. Jewitt, S. Sheppard, J. Kleyna",IAUC 8523,65085,,,,,,21327600,1162.9264,0.511,164.8,ecliptic
+S/2004 S12,Saturn,,S/2004 S12,,2005,,2005,"D. Jewitt, S. Sheppard, J. Kleyna",IAUC 8523,65086,,,,,,19801000,1040.3896,0.337,164.7,ecliptic
+S/2004 S13,Saturn,,S/2004 S13,,2005,,2005,"D. Jewitt, S. Sheppard, J. Kleyna",IAUC 8523,65087,,,,,,18453700,936.0889,0.265,169.0,ecliptic
+S/2004 S17,Saturn,,S/2004 S17,,2005,,2005,"D. Jewitt, S. Sheppard, J. Kleyna",IAUC 8523,65088,,,,,,19699000,1032.3694,0.162,167.9,ecliptic
+S/2004 S21,Saturn,,S/2004 S21,,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T127,65079,,,,,,23160900,1316.1167,0.394,153.2,ecliptic
+S/2004 S24,Saturn,,S/2004 S24,,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T131,65070,,,,,,23338200,1331.3222,0.071,37.4,ecliptic
+S/2004 S28,Saturn,,S/2004 S28,,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T135,65077,,,,,,21865900,1207.1833,0.159,167.9,ecliptic
+S/2004 S31,Saturn,,S/2004 S31,,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T153,65067,,,,,,17497100,863.9229,0.159,48.0,ecliptic
+S/2004 S36,Saturn,,S/2004 S36,,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T158,65081,,,,,,23390800,1335.8042,0.625,153.3,ecliptic
+S/2004 S37,Saturn,,S/2004 S37,,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T159,65082,,,,,,15956300,752.5465,0.448,158.2,ecliptic
+S/2004 S39,Saturn,,S/2004 S39,,2004,,2019,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2019-T161,65084,,,,,,23192400,1318.7417,0.100,165.9,ecliptic
+S/2004 S40,Saturn,,S/2004 S40,,2004,,2023,"D.C. Jewitt, S.S. Sheppard, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J24,65098,,,,,,16075600,760.9993,0.297,169.2,ecliptic
+S/2004 S41,Saturn,,S/2004 S41,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J37,65104,,,,,,18095400,908.8924,0.301,165.7,ecliptic
+S/2004 S42,Saturn,,S/2004 S42,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J41,65108,,,,,,18240700,919.8847,0.158,165.7,ecliptic
+S/2004 S43,Saturn,,S/2004 S43,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J45,65111,,,,,,18935700,972.8528,0.432,171.1,ecliptic
+S/2004 S44,Saturn,,S/2004 S44,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman",MPEC 2023-J46,65112,,,,,,19515400,1017.9146,0.129,167.7,ecliptic
+S/2004 S45,Saturn,,S/2004 S45,,2004,,2023,"D.C. Jewitt, S.S. Sheppard, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J47,65113,,,,,,19693700,1031.8604,0.551,154.0,ecliptic
+S/2004 S46,Saturn,,S/2004 S46,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J60,65121,,,,,,20513800,1096.9882,0.249,177.2,ecliptic
+S/2004 S47,Saturn,,S/2004 S47,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J62,65123,,,,,,16050700,759.2201,0.291,160.9,ecliptic
+S/2004 S48,Saturn,,S/2004 S48,,2004,,2023,"D.C. Jewitt, S.S. Sheppard, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J166,65139,,,,,,22137400,1229.8632,0.374,161.9,ecliptic
+S/2004 S49,Saturn,,S/2004 S49,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J168,65141,,,,,,22399400,1251.6847,0.453,159.8,ecliptic
+S/2004 S50,Saturn,,S/2004 S50,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J169,65142,,,,,,22345000,1247.1917,0.450,164.0,ecliptic
+S/2004 S51,Saturn,,S/2004 S51,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J177,65150,,,,,,25207100,1494.4076,0.201,171.2,ecliptic
+S/2004 S52,Saturn,,S/2004 S52,,2004,,2023,"D.C. Jewitt, S.S. Sheppard, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J179,65152,,,,,,26446400,1605.8868,0.291,165.4,ecliptic
+S/2004 S53,Saturn,,S/2004 S53,,2004,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-K03,65154,,,,,,23279800,1326.1840,0.240,162.6,ecliptic
+S/2004 S54,Saturn,,S/2004 S54,,2004,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65158,,,,,,11277500,447.1410,0.373,48.1,ecliptic
+S/2004 S55,Saturn,,S/2004 S55,,2004,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65159,,,,,,11294700,448.1618,0.260,48.9,ecliptic
+S/2004 S56,Saturn,,S/2004 S56,,2004,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65160,,,,,,13670200,596.6938,0.339,161.6,ecliptic
+S/2004 S57,Saturn,,S/2004 S57,,2004,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65161,,,,,,18150500,913.0736,0.263,167.9,ecliptic
+S/2004 S58,Saturn,,S/2004 S58,,2004,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65162,,,,,,18254500,920.8035,0.249,45.7,ecliptic
+S/2004 S59,Saturn,,S/2004 S59,,2004,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65163,,,,,,19170700,991.1819,0.262,167.3,ecliptic
+S/2004 S60,Saturn,,S/2004 S60,,2004,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65164,,,,,,19517000,1018.1285,0.280,173.8,ecliptic
+S/2004 S61,Saturn,,S/2004 S61,,2004,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65165,,,,,,20986900,1135.0646,0.466,168.4,ecliptic
+S/2005 S4,Saturn,,S/2005 S4,,2005,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J79,65129,,,,,,11324500,449.9250,0.315,48.0,ecliptic
+S/2005 S5,Saturn,,S/2005 S5,,2005,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J85,65135,,,,,,21364900,1165.9562,0.588,169.5,ecliptic
+S/2005 S6,Saturn,,S/2005 S6,,2005,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65166,,,,,,18107300,909.5785,0.084,47.7,ecliptic
+S/2005 S7,Saturn,,S/2005 S7,,2005,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65167,,,,,,18502500,939.7451,0.565,34.6,ecliptic
+S/2006 S1,Saturn,,S/2006 S1,,2006,,2006,"S. Sheppard, D. Jewitt, J. Kleyna",IAUC 8727,65089,,,,,,18746300,958.3236,0.105,156.1,ecliptic
+S/2006 S3,Saturn,,S/2006 S3,,2006,,2006,"S. Sheppard, D. Jewitt, J. Kleyna",IAUC 8727,65090,,,,,,21353100,1165.0194,0.432,156.1,ecliptic
+S/2006 S9,Saturn,,S/2006 S9,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J22,65100,,,,,,14406700,645.5771,0.249,173.0,ecliptic
+S/2006 S10,Saturn,,S/2006 S10,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J42,65109,,,,,,18979900,976.3438,0.151,161.6,ecliptic
+S/2006 S11,Saturn,,S/2006 S11,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J48,65114,,,,,,19711900,1033.3521,0.143,174.1,ecliptic
+S/2006 S12,Saturn,,S/2006 S12,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J49,65115,,,,,,19570300,1022.2868,0.542,38.6,ecliptic
+S/2006 S13,Saturn,,S/2006 S13,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J56,65117,,,,,,19953300,1052.3160,0.313,162.0,ecliptic
+S/2006 S14,Saturn,,S/2006 S14,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J64,65125,,,,,,21062300,1141.2708,0.060,166.7,ecliptic
+S/2006 S15,Saturn,,S/2006 S15,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman",MPEC 2023-J163,65136,,,,,,21799600,1201.6924,0.117,161.1,ecliptic
+S/2006 S16,Saturn,,S/2006 S16,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J164,65137,,,,,,21721200,1195.1285,0.204,164.1,ecliptic
+S/2006 S17,Saturn,,S/2006 S17,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman",MPEC 2023-J165,65138,,,,,,22384200,1250.4639,0.425,168.7,ecliptic
+S/2006 S18,Saturn,,S/2006 S18,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J170,65143,,,,,,22760600,1282.0917,0.131,169.5,ecliptic
+S/2006 S19,Saturn,,S/2006 S19,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J176,65149,,,,,,23800500,1371.0201,0.467,175.5,ecliptic
+S/2006 S20,Saturn,,S/2006 S20,,2006,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-K118,65157,,,,,,13193700,565.7889,0.206,173.1,ecliptic
+S/2006 S21,Saturn,,S/2006 S21,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65168,,,,,,14976500,684.2764,0.204,169.8,ecliptic
+S/2006 S22,Saturn,,S/2006 S22,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65169,,,,,,15109500,693.4146,0.246,172.0,ecliptic
+S/2006 S23,Saturn,,S/2006 S23,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65170,,,,,,18269700,921.8632,0.190,43.8,ecliptic
+S/2006 S24,Saturn,,S/2006 S24,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65171,,,,,,18210700,917.5590,0.352,165.9,ecliptic
+S/2006 S25,Saturn,,S/2006 S25,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65172,,,,,,18572400,945.0681,0.303,158.8,ecliptic
+S/2006 S26,Saturn,,S/2006 S26,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65173,,,,,,18619300,948.6722,0.248,171.9,ecliptic
+S/2006 S27,Saturn,,S/2006 S27,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65174,,,,,,19205700,993.7889,0.140,170.5,ecliptic
+S/2006 S28,Saturn,,S/2006 S28,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65175,,,,,,21955100,1214.5257,0.210,172.9,ecliptic
+S/2006 S29,Saturn,,S/2006 S29,,2006,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65176,,,,,,25212100,1494.7833,0.239,156.2,ecliptic
+S/2007 S2,Saturn,,S/2007 S2,,2007,,2007,"S. Sheppard, D. Jewitt, J. Kleyna",IAUC 8836,65091,,,,,,15939100,751.3306,0.232,174.0,ecliptic
+S/2007 S3,Saturn,,S/2007 S3,,2007,,2007,"S. Sheppard, D. Jewitt, J. Kleyna",IAUC 8836,65092,,,,,,19614400,1025.6986,0.150,173.8,ecliptic
+S/2007 S5,Saturn,,S/2007 S5,,2007,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J34,65101,,,,,,15835600,744.0056,0.104,158.4,ecliptic
+S/2007 S6,Saturn,,S/2007 S6,,2007,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J40,65107,,,,,,18545000,942.9785,0.168,166.5,ecliptic
+S/2007 S7,Saturn,,S/2007 S7,,2007,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",MPEC 2023-J80,65130,,,,,,15931600,750.7958,0.217,169.3,ecliptic
+S/2007 S8,Saturn,,S/2007 S8,,2007,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J81,65131,,,,,,17048900,831.2111,0.490,36.2,ecliptic
+S/2007 S9,Saturn,,S/2007 S9,,2007,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman",MPEC 2023-K02,65153,,,,,,20174600,1069.8069,0.360,159.3,ecliptic
+S/2007 S10,Saturn,,S/2007 S10,,2007,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65177,,,,,,11364900,452.3576,0.367,45.8,ecliptic
+S/2007 S11,Saturn,,S/2007 S11,,2007,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65178,,,,,,17434400,859.5264,0.499,35.5,ecliptic
+S/2009 S1,Saturn,,S/2009 S1,,2009,,2009,Cassini Imaging Science Team,IAUC 9091,,,,,,,,,,,
+S/2009 S2,Saturn,,S/2009 S2,,2009,,2026,Cassini Imaging Science Team,MPEC 2026-M19,65304,,,,,,117061,0.473026,0.000,0.0,equatorial
+S/2019 S1,Saturn,,S/2019 S1,,2019,,2021,"E.J. Ashton, B.J. Gladman, J.-M. Petit, C. Veillet, M. Alexandersen",MPEC 2021-W14,65093,,,,,,11245400,445.1701,0.383,49.5,ecliptic
+S/2019 S2,Saturn,,S/2019 S2,,2019,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J25,65094,,,,,,16560300,795.6722,0.279,173.3,ecliptic
+S/2019 S3,Saturn,,S/2019 S3,,2019,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J26,65095,,,,,,17077400,833.1917,0.248,166.9,ecliptic
+S/2019 S4,Saturn,,S/2019 S4,,2019,,2023,"E.J. Ashton, B.J. Gladman",MPEC 2023-J36,65103,,,,,,17951900,898.0889,0.408,170.1,ecliptic
+S/2019 S5,Saturn,,S/2019 S5,,2019,,2023,"E.J. Ashton, B.J. Gladman",MPEC 2023-J43,65110,,,,,,19090100,984.8722,0.216,158.8,ecliptic
+S/2019 S6,Saturn,,S/2019 S6,,2019,,2023,"E.J. Ashton, B.J. Gladman",MPEC 2023-J55,65116,,,,,,18205600,917.1056,0.120,46.4,ecliptic
+S/2019 S7,Saturn,,S/2019 S7,,2019,,2023,"E.J. Ashton, B.J. Gladman",MPEC 2023-J57,65118,,,,,,20185100,1070.8007,0.233,174.2,ecliptic
+S/2019 S8,Saturn,,S/2019 S8,,2019,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J58,65119,,,,,,20287400,1078.8604,0.311,172.8,ecliptic
+S/2019 S9,Saturn,,S/2019 S9,,2019,,2023,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman",MPEC 2023-J59,65120,,,,,,20359700,1084.6194,0.433,159.5,ecliptic
+S/2019 S10,Saturn,,S/2019 S10,,2019,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J61,65122,,,,,,20700300,1111.9924,0.248,163.9,ecliptic
+S/2019 S11,Saturn,,S/2019 S11,,2019,,2023,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J63,65124,,,,,,20664200,1109.1097,0.513,144.6,ecliptic
+S/2019 S12,Saturn,,S/2019 S12,,2019,,2023,"E.J. Ashton, B.J. Gladman",MPEC 2023-J67,65126,,,,,,20895000,1127.5993,0.476,167.1,ecliptic
+S/2019 S13,Saturn,,S/2019 S13,,2019,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J69,65128,,,,,,20964500,1133.2653,0.318,177.3,ecliptic
+S/2019 S14,Saturn,,S/2019 S14,,2019,,2023,"E.J. Ashton, B.J. Gladman",MPEC 2023-J83,65133,,,,,,17852800,890.5868,0.172,46.2,ecliptic
+S/2019 S15,Saturn,,S/2019 S15,,2019,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J84,65134,,,,,,21191100,1151.6611,0.257,157.8,ecliptic
+S/2019 S16,Saturn,,S/2019 S16,,2019,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J171,65144,,,,,,23265200,1324.9458,0.250,162.0,ecliptic
+S/2019 S17,Saturn,,S/2019 S17,,2019,,2023,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J172,65145,,,,,,22722700,1278.9618,0.546,155.5,ecliptic
+S/2019 S18,Saturn,,S/2019 S18,,2019,,2023,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J173,65146,,,,,,23139500,1314.2674,0.509,154.6,ecliptic
+S/2019 S19,Saturn,,S/2019 S19,,2019,,2023,"E.J. Ashton, B.J. Gladman",MPEC 2023-J174,65147,,,,,,23044400,1306.1604,0.458,151.8,ecliptic
+S/2019 S20,Saturn,,S/2019 S20,,2019,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J175,65148,,,,,,23677900,1360.4674,0.354,156.0,ecliptic
+S/2019 S21,Saturn,,S/2019 S21,,2019,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-K05,65156,,,,,,26439500,1605.2799,0.155,171.9,ecliptic
+S/2019 S22,Saturn,,S/2019 S22,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65179,,,,,,11305100,448.7750,0.369,47.3,ecliptic
+S/2019 S23,Saturn,,S/2019 S23,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65180,,,,,,11310200,449.0806,0.255,48.7,ecliptic
+S/2019 S24,Saturn,,S/2019 S24,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65181,,,,,,11360500,452.0743,0.345,46.7,ecliptic
+S/2019 S25,Saturn,,S/2019 S25,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65182,,,,,,11329400,450.2181,0.271,48.1,ecliptic
+S/2019 S26,Saturn,,S/2019 S26,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65183,,,,,,11390900,453.8882,0.365,48.1,ecliptic
+S/2019 S27,Saturn,,S/2019 S27,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65184,,,,,,16267000,774.6333,0.420,162.1,ecliptic
+S/2019 S28,Saturn,,S/2019 S28,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65185,,,,,,17496000,864.0938,0.199,158.4,ecliptic
+S/2019 S29,Saturn,,S/2019 S29,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65186,,,,,,17353900,853.6229,0.441,37.7,ecliptic
+S/2019 S30,Saturn,,S/2019 S30,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65187,,,,,,17709900,879.9708,0.107,168.3,ecliptic
+S/2019 S31,Saturn,,S/2019 S31,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65188,,,,,,17739100,882.2410,0.488,39.8,ecliptic
+S/2019 S32,Saturn,,S/2019 S32,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65189,,,,,,17960500,898.7083,0.276,46.2,ecliptic
+S/2019 S33,Saturn,,S/2019 S33,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65190,,,,,,18696100,954.5340,0.289,170.4,ecliptic
+S/2019 S34,Saturn,,S/2019 S34,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65191,,,,,,18446800,935.4472,0.536,37.6,ecliptic
+S/2019 S35,Saturn,,S/2019 S35,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65192,,,,,,18557800,943.9993,0.577,157.3,ecliptic
+S/2019 S36,Saturn,,S/2019 S36,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65193,,,,,,19903200,1048.4188,0.161,166.9,ecliptic
+S/2019 S37,Saturn,,S/2019 S37,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65194,,,,,,19996900,1055.7771,0.404,149.9,ecliptic
+S/2019 S38,Saturn,,S/2019 S38,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65195,,,,,,21998400,1218.2743,0.399,163.0,ecliptic
+S/2019 S39,Saturn,,S/2019 S39,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65196,,,,,,23784500,1369.6437,0.098,174.5,ecliptic
+S/2019 S40,Saturn,,S/2019 S40,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65197,,,,,,24087800,1395.8771,0.088,161.8,ecliptic
+S/2019 S41,Saturn,,S/2019 S41,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65198,,,,,,24493600,1431.2979,0.257,157.1,ecliptic
+S/2019 S42,Saturn,,S/2019 S42,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65199,,,,,,24111600,1397.9750,0.121,163.2,ecliptic
+S/2019 S43,Saturn,,S/2019 S43,,2019,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65200,,,,,,26664100,1625.9000,0.277,165.3,ecliptic
+S/2019 S44,Saturn,,S/2019 S44,,2019,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65201,,,,,,26796900,1638.1104,0.512,172.6,ecliptic
+S/2020 S1,Saturn,,S/2020 S1,,2020,,2023,"S.S. Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J21,65096,,,,,,11338600,450.7722,0.337,48.2,ecliptic
+S/2020 S2,Saturn,,S/2020 S2,,2020,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J27,65097,,,,,,17869000,891.8576,0.152,170.7,ecliptic
+S/2020 S3,Saturn,,S/2020 S3,,2020,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J35,65102,,,,,,18056800,905.8410,0.142,46.0,ecliptic
+S/2020 S4,Saturn,,S/2020 S4,,2020,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J38,65105,,,,,,18236400,919.5174,0.496,40.1,ecliptic
+S/2020 S5,Saturn,,S/2020 S5,,2020,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J39,65106,,,,,,18391000,931.1889,0.220,48.2,ecliptic
+S/2020 S6,Saturn,,S/2020 S6,,2020,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J68,65127,,,,,,21253300,1156.8111,0.480,166.9,ecliptic
+S/2020 S7,Saturn,,S/2020 S7,,2020,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J82,65132,,,,,,17394000,856.5340,0.500,161.4,ecliptic
+S/2020 S8,Saturn,,S/2020 S8,,2020,,2023,"S.S Sheppard, D.C. Jewitt, J. Kleyna, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J167,65140,,,,,,21967200,1215.6063,0.252,161.8,ecliptic
+S/2020 S9,Saturn,,S/2020 S9,,2020,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-J178,65151,,,,,,25408700,1512.3840,0.531,161.4,ecliptic
+S/2020 S10,Saturn,,S/2020 S10,,2020,,2023,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2023-K04,65155,,,,,,25315300,1503.9681,0.296,165.6,ecliptic
+S/2020 S11,Saturn,,S/2020 S11,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65202,,,,,,11295600,448.2111,0.372,48.2,ecliptic
+S/2020 S12,Saturn,,S/2020 S12,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65203,,,,,,11314500,449.3271,0.260,50.8,ecliptic
+S/2020 S13,Saturn,,S/2020 S13,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65204,,,,,,11415600,455.3875,0.373,48.0,ecliptic
+S/2020 S14,Saturn,,S/2020 S14,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65205,,,,,,16186200,768.8625,0.313,161.7,ecliptic
+S/2020 S15,Saturn,,S/2020 S15,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65206,,,,,,16729200,807.8243,0.462,37.1,ecliptic
+S/2020 S16,Saturn,,S/2020 S16,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65207,,,,,,16963400,824.9229,0.405,167.3,ecliptic
+S/2020 S17,Saturn,,S/2020 S17,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65208,,,,,,17094200,834.4472,0.378,148.9,ecliptic
+S/2020 S18,Saturn,,S/2020 S18,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65209,,,,,,17777900,885.1153,0.180,168.9,ecliptic
+S/2020 S19,Saturn,,S/2020 S19,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65210,,,,,,17726700,881.0431,0.159,48.1,ecliptic
+S/2020 S20,Saturn,,S/2020 S20,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65211,,,,,,17997300,901.5250,0.133,169.8,ecliptic
+S/2020 S21,Saturn,,S/2020 S21,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65212,,,,,,18862100,967.2604,0.307,169.9,ecliptic
+S/2020 S22,Saturn,,S/2020 S22,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65213,,,,,,19443000,1012.2410,0.059,161.3,ecliptic
+S/2020 S23,Saturn,,S/2020 S23,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65214,,,,,,19801500,1040.3757,0.089,165.0,ecliptic
+S/2020 S24,Saturn,,S/2020 S24,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65215,,,,,,20618300,1105.4083,0.230,159.6,ecliptic
+S/2020 S25,Saturn,,S/2020 S25,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65216,,,,,,20763700,1117.0889,0.316,171.8,ecliptic
+S/2020 S26,Saturn,,S/2020 S26,,2020,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65217,,,,,,21264400,1157.7660,0.273,163.2,ecliptic
+S/2020 S27,Saturn,,S/2020 S27,,2020,,2025,"S.S. Sheppard, D.C. Jewitt, E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, J. Kleyna",MPEC 2025-E155,65218,,,,,,21802300,1202.0160,0.255,145.3,ecliptic
+S/2020 S28,Saturn,,S/2020 S28,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65219,,,,,,21993700,1217.8104,0.474,160.1,ecliptic
+S/2020 S29,Saturn,,S/2020 S29,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65220,,,,,,22301400,1243.4493,0.047,169.1,ecliptic
+S/2020 S30,Saturn,,S/2020 S30,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65221,,,,,,21790700,1201.0187,0.601,154.2,ecliptic
+S/2020 S31,Saturn,,S/2020 S31,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65222,,,,,,22457300,1256.5035,0.238,163.8,ecliptic
+S/2020 S32,Saturn,,S/2020 S32,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65223,,,,,,21884100,1208.8486,0.502,169.1,ecliptic
+S/2020 S33,Saturn,,S/2020 S33,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65224,,,,,,22922500,1295.8500,0.555,162.8,ecliptic
+S/2020 S34,Saturn,,S/2020 S34,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65225,,,,,,22435600,1254.6069,0.154,160.6,ecliptic
+S/2020 S35,Saturn,,S/2020 S35,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65226,,,,,,23030300,1304.9653,0.225,174.9,ecliptic
+S/2020 S36,Saturn,,S/2020 S36,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65227,,,,,,22806200,1286.0292,0.336,168.8,ecliptic
+S/2020 S37,Saturn,,S/2020 S37,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65228,,,,,,23751800,1366.8215,0.344,174.8,ecliptic
+S/2020 S38,Saturn,,S/2020 S38,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65229,,,,,,23583900,1352.4347,0.513,159.7,ecliptic
+S/2020 S39,Saturn,,S/2020 S39,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65230,,,,,,24262400,1411.1451,0.305,160.1,ecliptic
+S/2020 S40,Saturn,,S/2020 S40,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65231,,,,,,23785900,1369.7562,0.412,167.3,ecliptic
+S/2020 S41,Saturn,,S/2020 S41,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65232,,,,,,25876400,1554.3993,0.402,160.2,ecliptic
+S/2020 S42,Saturn,,S/2020 S42,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65233,,,,,,25329400,1505.3118,0.506,157.5,ecliptic
+S/2020 S43,Saturn,,S/2020 S43,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65234,,,,,,26657400,1625.2931,0.203,164.6,ecliptic
+S/2020 S44,Saturn,,S/2020 S44,,2020,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65235,,,,,,27259400,1680.6410,0.199,168.5,ecliptic
+S/2020 S45,Saturn,,S/2020 S45,,2020,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65286,,,,,,23507700,1345.7917,0.199,172.8,ecliptic
+S/2020 S46,Saturn,,S/2020 S46,,2020,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65287,,,,,,18892100,969.5965,0.207,167.3,ecliptic
+S/2020 S47,Saturn,,S/2020 S47,,2020,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65288,,,,,,21397400,1168.5778,0.564,146.1,ecliptic
+S/2020 S48,Saturn,,S/2020 S48,,2020,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65289,,,,,,11355100,451.7528,0.373,45.9,ecliptic
+S/2020 S49,Saturn,,S/2020 S49,,2020,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2026-G74,65297,,,,,,11305900,448.8382,0.373,48.0,ecliptic
+S/2023 S1,Saturn,,S/2023 S1,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65236,,,,,,11205400,442.8632,0.386,48.8,ecliptic
+S/2023 S2,Saturn,,S/2023 S2,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65237,,,,,,11309900,449.0535,0.339,45.7,ecliptic
+S/2023 S3,Saturn,,S/2023 S3,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65238,,,,,,17646400,875.0007,0.178,46.9,ecliptic
+S/2023 S4,Saturn,,S/2023 S4,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65239,,,,,,17764600,884.1111,0.276,170.0,ecliptic
+S/2023 S5,Saturn,,S/2023 S5,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65240,,,,,,25583500,1528.0368,0.599,168.8,ecliptic
+S/2023 S6,Saturn,,S/2023 S6,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65241,,,,,,11953100,487.9090,0.336,47.4,ecliptic
+S/2023 S7,Saturn,,S/2023 S7,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65242,,,,,,12133700,499.0097,0.284,44.7,ecliptic
+S/2023 S8,Saturn,,S/2023 S8,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65243,,,,,,14018800,619.6910,0.122,166.9,ecliptic
+S/2023 S9,Saturn,,S/2023 S9,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65244,,,,,,13167500,564.1139,0.141,172.2,ecliptic
+S/2023 S10,Saturn,,S/2023 S10,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65245,,,,,,15500200,720.4931,0.302,163.0,ecliptic
+S/2023 S11,Saturn,,S/2023 S11,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65246,,,,,,14046100,621.4931,0.300,170.9,ecliptic
+S/2023 S12,Saturn,,S/2023 S12,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65247,,,,,,15805900,741.9167,0.601,168.8,ecliptic
+S/2023 S13,Saturn,,S/2023 S13,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65248,,,,,,15193000,699.1799,0.179,168.5,ecliptic
+S/2023 S14,Saturn,,S/2023 S14,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65249,,,,,,16853000,816.8618,0.497,171.6,ecliptic
+S/2023 S15,Saturn,,S/2023 S15,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65250,,,,,,18241300,919.9347,0.549,161.9,ecliptic
+S/2023 S16,Saturn,,S/2023 S16,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65251,,,,,,17005300,827.9111,0.270,162.6,ecliptic
+S/2023 S17,Saturn,,S/2023 S17,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65252,,,,,,17385300,855.9354,0.498,35.9,ecliptic
+S/2023 S18,Saturn,,S/2023 S18,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65253,,,,,,17381700,855.6535,0.448,36.7,ecliptic
+S/2023 S19,Saturn,,S/2023 S19,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65254,,,,,,17590300,870.9229,0.092,48.2,ecliptic
+S/2023 S20,Saturn,,S/2023 S20,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65255,,,,,,17261000,846.7653,0.442,136.5,ecliptic
+S/2023 S21,Saturn,,S/2023 S21,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65256,,,,,,17755400,883.3083,0.077,157.3,ecliptic
+S/2023 S22,Saturn,,S/2023 S22,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65257,,,,,,18577500,945.3701,0.182,47.5,ecliptic
+S/2023 S23,Saturn,,S/2023 S23,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65258,,,,,,18783700,961.2236,0.350,164.8,ecliptic
+S/2023 S24,Saturn,,S/2023 S24,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65259,,,,,,18351800,928.2451,0.374,169.7,ecliptic
+S/2023 S25,Saturn,,S/2023 S25,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65260,,,,,,19136600,988.5278,0.281,166.4,ecliptic
+S/2023 S26,Saturn,,S/2023 S26,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65261,,,,,,19894300,1047.7618,0.306,163.9,ecliptic
+S/2023 S27,Saturn,,S/2023 S27,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65262,,,,,,19820100,1041.8521,0.652,151.1,ecliptic
+S/2023 S28,Saturn,,S/2023 S28,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65263,,,,,,19881000,1046.5556,0.575,168.7,ecliptic
+S/2023 S29,Saturn,,S/2023 S29,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65264,,,,,,20042400,1059.4208,0.141,172.2,ecliptic
+S/2023 S30,Saturn,,S/2023 S30,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65265,,,,,,18238300,919.7139,0.493,142.4,ecliptic
+S/2023 S31,Saturn,,S/2023 S31,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65266,,,,,,20729200,1114.2889,0.182,163.0,ecliptic
+S/2023 S32,Saturn,,S/2023 S32,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65267,,,,,,20454400,1092.2417,0.037,169.8,ecliptic
+S/2023 S33,Saturn,,S/2023 S33,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65268,,,,,,21621900,1187.0667,0.665,155.8,ecliptic
+S/2023 S34,Saturn,,S/2023 S34,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65269,,,,,,20803900,1120.3833,0.570,168.4,ecliptic
+S/2023 S35,Saturn,,S/2023 S35,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65270,,,,,,22269700,1240.7618,0.151,168.5,ecliptic
+S/2023 S36,Saturn,,S/2023 S36,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65271,,,,,,22230600,1237.6104,0.359,166.3,ecliptic
+S/2023 S37,Saturn,,S/2023 S37,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65272,,,,,,19889800,1047.3903,0.215,172.3,ecliptic
+S/2023 S38,Saturn,,S/2023 S38,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65273,,,,,,12823500,546.3146,0.909,149.2,ecliptic
+S/2023 S39,Saturn,,S/2023 S39,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65274,,,,,,20824500,1121.9938,0.124,164.8,ecliptic
+S/2023 S40,Saturn,,S/2023 S40,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65275,,,,,,21065100,1141.4813,0.342,169.6,ecliptic
+S/2023 S41,Saturn,,S/2023 S41,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65276,,,,,,21286400,1159.5160,0.279,172.1,ecliptic
+S/2023 S42,Saturn,,S/2023 S42,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65277,,,,,,21837000,1204.8146,0.059,166.7,ecliptic
+S/2023 S43,Saturn,,S/2023 S43,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65278,,,,,,22563900,1265.5667,0.264,170.3,ecliptic
+S/2023 S44,Saturn,,S/2023 S44,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65279,,,,,,19292400,1000.4722,0.434,167.4,ecliptic
+S/2023 S45,Saturn,,S/2023 S45,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65280,,,,,,23438400,1339.8472,0.633,157.4,ecliptic
+S/2023 S46,Saturn,,S/2023 S46,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65281,,,,,,24708900,1450.2715,0.336,143.2,ecliptic
+S/2023 S47,Saturn,,S/2023 S47,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65282,,,,,,25102300,1485.0417,0.101,162.5,ecliptic
+S/2023 S48,Saturn,,S/2023 S48,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2025-E154,65283,,,,,,20029200,1058.3493,0.022,169.7,ecliptic
+S/2023 S49,Saturn,,S/2023 S49,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65284,,,,,,21766500,1198.9896,0.026,171.7,ecliptic
+S/2023 S50,Saturn,,S/2023 S50,,2023,,2025,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2025-E153,65285,,,,,,11656500,469.8201,0.263,166.1,ecliptic
+S/2023 S51,Saturn,,S/2023 S51,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65290,,,,,,23431500,1339.2104,0.191,163.3,ecliptic
+S/2023 S52,Saturn,,S/2023 S52,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65291,,,,,,22528000,1262.3438,0.124,146.2,ecliptic
+S/2023 S53,Saturn,,S/2023 S53,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65292,,,,,,17181100,840.8181,0.103,171.2,ecliptic
+S/2023 S54,Saturn,,S/2023 S54,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65293,,,,,,17485100,863.3486,0.480,37.8,ecliptic
+S/2023 S55,Saturn,,S/2023 S55,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65294,,,,,,16875100,818.5125,0.491,35.9,ecliptic
+S/2023 S56,Saturn,,S/2023 S56,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65295,,,,,,11287500,447.7458,0.358,45.4,ecliptic
+S/2023 S57,Saturn,,S/2023 S57,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-F14,65296,,,,,,20536100,1098.8285,0.245,168.0,ecliptic
+S/2023 S58,Saturn,,S/2023 S58,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-G68,65298,,,,,,17206000,842.6812,0.093,169.6,ecliptic
+S/2023 S59,Saturn,,S/2023 S59,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-G69,65299,,,,,,20064000,1061.0410,0.467,169.5,ecliptic
+S/2023 S60,Saturn,,S/2023 S60,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-G70,65300,,,,,,17493700,863.9632,0.206,170.7,ecliptic
+S/2023 S61,Saturn,,S/2023 S61,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-G71,65301,,,,,,18067700,906.8486,0.557,158.0,ecliptic
+S/2023 S62,Saturn,,S/2023 S62,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen, W.C. Fraser, S.M. Lawler, J.J. Kavelaars",MPEC 2026-G72,65302,,,,,,14025900,620.1486,0.467,155.6,ecliptic
+S/2023 S63,Saturn,,S/2023 S63,,2023,,2026,"E.J. Ashton, B.J. Gladman, J.-M. Petit, M. Alexandersen",MPEC 2026-G75,65303,,,,,,18482600,938.2549,0.266,165.0,ecliptic
+Ariel,Uranus,Ariel,,I,1851,,,W. Lassell,IAU WGPSN,701,578.9,0.6,1.539,0.026,83.5,190929,2.520379,0.001,0.0,equatorial
+Umbriel,Uranus,Umbriel,,II,1851,,,W. Lassell,IAU WGPSN,702,584.7,2.8,1.523,0.041,85.1,265986,4.144177,0.004,0.1,equatorial
+Titania,Uranus,Titania,,III,1787,,,W. Herschel,IAU WGPSN,703,788.9,1.8,1.653,0.032,226.9,436298,8.705869,0.002,0.1,equatorial
+Oberon,Uranus,Oberon,,IV,1787,,,W. Herschel,IAU WGPSN,704,761.4,2.6,1.664,0.050,205.3,583511,13.463237,0.002,0.1,equatorial
+Miranda,Uranus,Miranda,,V,1948,,,G. Kuiper,IAU WGPSN,705,235.8,0.7,1.178,0.053,4.3,129846,1.413479,0.001,4.4,equatorial
+Cordelia,Uranus,Cordelia,S/1986 U7,VI,1986,,,Voyager Science Team,IAU WGPSN,706,,,,,,49755,0.3347,0.000,0.2,Laplace
+Ophelia,Uranus,Ophelia,S/1986 U8,VII,1986,,,Voyager Science Team,IAU WGPSN,707,,,,,,53765,0.3764,0.011,0.2,Laplace
+Bianca,Uranus,Bianca,S/1986 U9,VIII,1986,,,Voyager Science Team,IAU WGPSN,708,,,,,,59170,0.4347,0.006,2.3,Laplace
+Cressida,Uranus,Cressida,S/1986 U3,IX,1986,,,Voyager Science Team,IAU WGPSN,709,,,,,,61770,0.4639,0.004,1.8,Laplace
+Desdemona,Uranus,Desdemona,S/1986 U6,X,1986,,,Voyager Science Team,IAU WGPSN,710,,,,,,62663,0.4736,0.007,3.1,Laplace
+Juliet,Uranus,Juliet,S/1986 U2,XI,1986,,,Voyager Science Team,IAU WGPSN,711,,,,,,64362,0.4931,0.006,3.0,Laplace
+Portia,Uranus,Portia,S/1986 U1,XII,1986,,,Voyager Science Team,IAU WGPSN,712,,,,,,66101,0.5132,0.004,2.7,Laplace
+Rosalind,Uranus,Rosalind,S/1986 U4,XIII,1986,,,Voyager Science Team,IAU WGPSN,713,,,,,,69930,0.5583,0.003,1.7,Laplace
+Belinda,Uranus,Belinda,S/1986 U5,XIV,1986,,,Voyager Science Team,IAU WGPSN,714,,,,,,75258,0.6236,0.002,1.4,Laplace
+Puck,Uranus,Puck,S/1985 U1,XV,1985,,,Voyager Science Team,IAU WGPSN,715,,,,,,86004,0.761833,0.000,0.3,equatorial
+Caliban,Uranus,Caliban,S/1997 U1,XVI,1997,,,"B.J. Gladman, P.D. Nicholson, J.A. Burns, J.J. Kavelaars",IAU WGPSN,716,,,,,,7167000,580,0.200,141.4,ecliptic
+Sycorax,Uranus,Sycorax,S/1997 U2,XVII,1997,,,"P.D. Nicholson, B.J. Gladman, J.A. Burns, J.J. Kavelaars",IAU WGPSN,717,,,,,,12193200,1286,0.520,157.0,ecliptic
+Prospero,Uranus,Prospero,S/1999 U3,XVIII,1999,,1999,"M. Holman, J.J. Kavelaars, B. Gladman, J.-M. Petit, H. Scholl",IAUC 7248,718,,,,,,16221000,1974,0.441,149.4,ecliptic
+Setebos,Uranus,Setebos,S/1999 U1,XIX,1999,,1999,"J.J. Kavelaars, B. Gladman, M. Holman, J.-M. Petit, H. Scholl",IAUC 7230,719,,,,,,17519800,2215,0.579,153.9,ecliptic
+Stephano,Uranus,Stephano,S/1999 U2,XX,1999,,1999,"B. Gladman, M. Holman, J.J. Kavelaars, J.-M. Petit, H. Scholl",IAUC 7230,720,,,,,,7951400,677,0.235,143.6,ecliptic
+Trinculo,Uranus,Trinculo,S/2001 U1,XXI,2001,,2002,"M. Holman, J.J. Kavelaars, D. Milisavljevic",IAUC 7980,721,,,,,,8502600,749,0.220,167.1,ecliptic
+Francisco,Uranus,Francisco,S/2001 U3,XXII,2001,,2003,"J.J. Kavelaars, M. Holman, D. Milisavljevic, T. Grav","IAUC 8216, IAUC 7980",722,,,,,,4275700,267,0.144,146.8,ecliptic
+Margaret,Uranus,Margaret,S/2003 U3,XXIII,2003,,2003,"S.S. Sheppard, D.C. Jewitt",IAUC 8217,723,,,,,,14425000,1655,0.642,60.5,ecliptic
+Ferdinand,Uranus,Ferdinand,S/2001 U2,XXIV,2001,,2003,"D. Milisavljevic, M. Holman, J.J. Kavelaars, T. Grav",IAUC 8213,724,,,,,,20421400,2788,0.395,169.2,ecliptic
+Perdita,Uranus,Perdita,S/1986 U10,XXV,1986,,1999,E. Karkoschka,IAUC 7171,725,,,,,,76418,0.6382,0.005,1.6,Laplace
+Mab,Uranus,Mab,S/2003 U1,XXVI,2003,,2003,"M.R. Showalter, J.J. Lissauer",IAUC 8209,726,,,,,,97737,0.9229,0.006,1.8,Laplace
+Cupid,Uranus,Cupid,S/2003 U2,XXVII,2003,,2003,"M.R. Showalter, J.J. Lissauer",IAUC 8209,727,,,,,,74396,0.6125,0.007,2.0,Laplace
+S/2025 U1,Uranus,,S/2025 U1,XXVIII,2025,,2025,"M. El Moutamid, M. Hedman, M. Showalter, M. Tiscareno, I. de Pater, J. Lissauer, D. Souami",CBET 5593,75052,,,,,,57844,0.4201,0.039,4.0,Laplace
+S/2023 U1,Uranus,,S/2023 U1,,2023,,2024,S.S. Sheppard,MPEC 2024-D113,75051,,,,,,7976600,681,0.250,143.9,ecliptic
+Triton,Neptune,Triton,,I,1846,,,W. Lassell,IAU WGPSN,801,1352.60,2.40,2.0649,0.0110,1428.49546,354800,5.8792,0.000,157.3,equatorial
+Nereid,Neptune,Nereid,,II,1949,,,G.P. Kuiper,IAU WGPSN,802,170.00,25.00,,,0.00000,5513900,360.133039,0.751,5.1,ecliptic
+Naiad,Neptune,Naiad,S/1989 N6,III,1989,,,Voyager Science Team,IAU WGPSN,803,29.00,6.00,1.2511,1.0478,0.00853,48300,0.2951,0.001,4.7,equatorial
+Thalassa,Neptune,Thalassa,S/1989 N5,IV,1989,,,Voyager Science Team,IAU WGPSN,804,40.00,8.00,1.3184,0.8432,0.02359,50100,0.3118,0.001,0.2,equatorial
+Despina,Neptune,Despina,S/1989 N3,V,1989,,,Voyager Science Team,IAU WGPSN,805,74.00,10.00,1.0304,2.2689,0.11673,52600,0.3347,0.001,0.0,equatorial
+Galatea,Neptune,Galatea,S/1989 N4,VI,1989,,,Voyager Science Team,IAU WGPSN,806,79.00,12.00,1.3777,5.5695,0.18990,62000,0.4292,0.001,0.0,equatorial
+Larissa,Neptune,Larissa,S/1989 N2,VII,1989,,,Voyager Science Team,IAU WGPSN,807,96.00,7.00,1.0303,12.626,0.25484,73600,0.5549,0.001,0.2,equatorial
+Proteus,Neptune,Proteus,S/1989 N1,VIII,1989,,,Voyager Science Team,IAU WGPSN,808,208.00,8.00,1.0269,0.9695,2.58342,117700,1.1229,0.001,0.6,equatorial
+Halimede,Neptune,Halimede,S/2002 N1,IX,2002,,2003,"M. Holman, J.J. Kavelaars, T. Grav, W. Fraser, D. Milisavljevic",IAUC 8047,809,,,,,,16590500,1879,0.521,119.6,ecliptic
+Psamathe,Neptune,Psamathe,S/2003 N1,X,2003,,2003,"S.S. Sheppard, D.C. Jewitt, J. Kleyna",IAUC 8193,810,,,,,,47646600,9149,0.413,127.8,ecliptic
+Sao,Neptune,Sao,S/2002 N2,XI,2002,,2003,"T. Grav, M. Holman, J. Kavelaars, W. Fraser, D. Milisavljevic",IAUC 8047,811,,,,,,22239900,2919,0.296,50.2,ecliptic
+Laomedeia,Neptune,Laomedeia,S/2002 N3,XII,2002,,2003,"J. Kavelaars, M. Holman, T. Grav, W. Fraser, D. Milisavljevic",IAUC 8047,812,,,,,,23499900,3168,0.419,36.9,ecliptic
+Neso,Neptune,Neso,S/2002 N4,XIII,2002,,2003,"M. Holman, J. Kavelaars, T. Grav, W. Fraser, D. Milisavljevic",IAUC 8213,813,,,,,,49897800,9805,0.455,128.4,ecliptic
+Hippocamp,Neptune,Hippocamp,S/2004 N1,XIV,2013,,2013,"M.R. Showalter, I. de Pater, J.J. Lissauer, R.S. French",CBET 3586,814,,,,,,105300,0.9507,0.001,0.3,equatorial
+S/2002 N5,Neptune,,S/2002 N5,,2002,,2024,"M. Holman, J.J. Kavelaars, T. Grav, W. Fraser",MPEC 2024-D114,85051,,,,,,23414700,3151,0.433,46.3,ecliptic
+S/2021 N1,Neptune,,S/2021 N1,,2021,,2024,"S.S. Sheppard, D.J. Tholen, C. Trujillo, P.S. Lykawka",MPEC 2024-D112,85052,,,,,,50700200,10043,0.503,135.2,ecliptic
+Charon,Pluto,Charon,S/1978 P1,I,1978,,,J.W. Christy,IAU WGPSN,901,606.0,0.5,1.853,0.004,106.1,19600,6.387222,0.000,0.0,equatorial
+Nix,Pluto,Nix,S/2005 P2,II,2005,,2005,"H.A. Weaver, S.A. Stern, M.J. Mutchler, A.J. Steffl, M.W. Buie, W.J. Merline, J.R. Spencer, E.F. Young, L.A. Young",IAUC 8625,902,18.0,1.0,0.88,0.31,0.0015,49300,24.85,0.015,0.0,equatorial
+Hydra,Pluto,Hydra,S/2005 P1,III,2005,,2005,"H.A. Weaver, S.A. Stern, M.J. Mutchler, A.J. Steffl, M.W. Buie, W.J. Merline, J.R. Spencer, E.F. Young, L.A. Young",IAUC 8625,903,18.5,1.0,1.21,0.19,0.0020,65200,38.20,0.009,0.3,equatorial
+Kerberos,Pluto,Kerberos,S/2011 (134340) 1,IV,2011,,2011,"M.R. Showalter, D.P. Hamilton, S.A. Stern, H.A. Weaver, A.J. Steffl, L.A. Young",IAUC 9221,904,6.0,1.0,,,,58300,32.17,0.010,0.4,equatorial
+Styx,Pluto,Styx,S/2012 (134340) 1,V,2012,,2012,"M.R. Showalter, H.A. Weaver, S.A. Stern, A.J. Steffl, M.W. Buie, W.J. Merline, M.J. Mutchler, R. Soummer, H.B. Throop",IAUC 9253,905,5.2,1.0,,,,43200,20.16,0.025,0.0,equatorial

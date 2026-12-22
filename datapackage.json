@@ -1,0 +1,676 @@
+{
+  "name": "moons",
+  "title": "Moons of the Solar System",
+  "description": "Every known moon of the planets and Pluto: discovery year, discoverers, size, density and orbit. There are about 460, more than twice as many as in 2022, and Saturn has almost two in three.",
+  "keywords": [
+    "moons of the solar system",
+    "list of moons",
+    "how many moons does saturn have",
+    "moons of jupiter",
+    "number of moons per planet",
+    "planetary satellites",
+    "moon discovery dates",
+    "moon sizes and orbits",
+    "astronomy data"
+  ],
+  "licenses": [
+    {
+      "name": "other-pd",
+      "title": "Public domain",
+      "path": "https://ssd.jpl.nasa.gov/faq.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NASA/JPL Solar System Dynamics, Planetary Satellite Discovery Circumstances",
+      "path": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+    },
+    {
+      "title": "NASA/JPL Solar System Dynamics, Planetary Satellite Physical Parameters",
+      "path": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+    },
+    {
+      "title": "NASA/JPL Solar System Dynamics, Planetary Satellite Mean Elements",
+      "path": "https://ssd.jpl.nasa.gov/sats/elem/"
+    },
+    {
+      "title": "Central Bureau for Astronomical Telegrams, circulars (dates of 46 discovery announcements)",
+      "path": "https://www.cbat.eps.harvard.edu/iauc/RecentIAUCs.html"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 1100,
+    "gate": {
+      "minRows": 461,
+      "key": "moon",
+      "maxKeyLoss": 0.15,
+      "resources": {
+        "data/moon-list.csv": {
+          "minRows": 461,
+          "key": "moon",
+          "maxKeyLoss": 0.15,
+          "dateField": "year_announced"
+        },
+        "data/moons-by-planet.csv": {
+          "minRows": 9,
+          "key": "planet",
+          "maxKeyLoss": 0
+        },
+        "data/moons-by-year.csv": {
+          "minRows": 3336,
+          "key": [
+            "year",
+            "planet"
+          ],
+          "maxKeyLoss": 0,
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/moon-list.csv",
+      "name": "moon-list",
+      "title": "Every known moon, one row each",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "moon",
+            "type": "string",
+            "description": "Name, or the provisional designation if the moon has no name yet, such as S/2023 S1.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "planet",
+            "type": "string",
+            "description": "Planet the moon orbits, or the dwarf planet Pluto.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Earth",
+                "Mars",
+                "Jupiter",
+                "Saturn",
+                "Uranus",
+                "Neptune",
+                "Pluto"
+              ]
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Official name. Blank if it has none yet."
+          },
+          {
+            "name": "provisional_designation",
+            "type": "string",
+            "description": "Label given on discovery: S for satellite, the year of the first images, the planet's initial and a running number. Blank for moons found before the system began or where JPL gives none."
+          },
+          {
+            "name": "iau_number",
+            "type": "string",
+            "description": "Permanent number from the International Astronomical Union (IAU), in Roman numerals, such as VI for Titan (Saturn VI). Blank if not numbered yet."
+          },
+          {
+            "name": "year_discovered",
+            "type": "integer",
+            "description": "Year JPL gives for the discovery, often the year of the first images. Blank for Earth's Moon.",
+            "constraints": {
+              "minimum": 1610
+            }
+          },
+          {
+            "name": "year_confirmed",
+            "type": "integer",
+            "description": "Second year JPL gives, for the three moons that were seen, then found again or confirmed later.",
+            "constraints": {
+              "minimum": 1610
+            }
+          },
+          {
+            "name": "year_announced",
+            "type": "integer",
+            "description": "Year of the astronomical circular JPL cites for the moon. Blank for older moons where it cites none.",
+            "constraints": {
+              "minimum": 1999
+            }
+          },
+          {
+            "name": "discoverers",
+            "type": "string",
+            "description": "People or spacecraft team credited, as JPL writes them."
+          },
+          {
+            "name": "reference",
+            "type": "string",
+            "description": "Where the discovery is recorded: MPEC, IAUC and CBET are astronomical circulars; IAU WGPSN is the IAU's list of names."
+          },
+          {
+            "name": "jpl_code",
+            "type": "integer",
+            "description": "JPL's number for the moon, used in its Horizons system."
+          },
+          {
+            "name": "radius_km",
+            "type": "number",
+            "description": "Mean radius in kilometres: that of a ball with the same volume. Double it for the diameter.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "radius_uncertainty_km",
+            "type": "number",
+            "description": "Uncertainty in the radius, in kilometres.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "density_g_cm3",
+            "type": "number",
+            "description": "Mean density in grams per cubic centimetre. Water is 1.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "density_uncertainty_g_cm3",
+            "type": "number",
+            "description": "Uncertainty in the density.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "gm_km3_s2",
+            "type": "number",
+            "description": "Mass times the gravitational constant, in cubic kilometres per second squared. Blank for Kerberos and Styx, where JPL gives only an upper limit.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "distance_km",
+            "type": "number",
+            "description": "Average distance from the planet's centre in kilometres (the orbit's semi-major axis).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "orbital_period_days",
+            "type": "number",
+            "description": "Days to go round the planet once.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "eccentricity",
+            "type": "number",
+            "description": "How stretched the orbit is: 0 is a circle, close to 1 is a long thin oval.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          {
+            "name": "inclination_deg",
+            "type": "number",
+            "description": "Tilt of the orbit in degrees from the plane in inclination_plane. Over 90 means the moon goes round backwards.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 180
+            }
+          },
+          {
+            "name": "inclination_plane",
+            "type": "string",
+            "description": "Plane the tilt is measured from: ecliptic (Earth's orbit), equatorial (the planet's equator) or Laplace (in between, the plane the orbit wobbles around).",
+            "constraints": {
+              "enum": [
+                "ecliptic",
+                "equatorial",
+                "Laplace"
+              ]
+            }
+          }
+        ],
+        "primaryKey": "moon"
+      }
+    },
+    {
+      "path": "data/moons-by-planet.csv",
+      "name": "moons-by-planet",
+      "title": "Moons per planet",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "planet",
+            "type": "string",
+            "description": "Planet, or the dwarf planet Pluto, in order from the Sun.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Mercury",
+                "Venus",
+                "Earth",
+                "Mars",
+                "Jupiter",
+                "Saturn",
+                "Uranus",
+                "Neptune",
+                "Pluto"
+              ]
+            }
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "Planet or dwarf planet.",
+            "constraints": {
+              "enum": [
+                "planet",
+                "dwarf planet"
+              ]
+            }
+          },
+          {
+            "name": "moons",
+            "type": "integer",
+            "description": "Known moons.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "named_moons",
+            "type": "integer",
+            "description": "Moons with an official name.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "moons_with_size",
+            "type": "integer",
+            "description": "Moons with a radius in JPL's table.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "first_discovered",
+            "type": "integer",
+            "description": "Year the first moon was discovered. Blank for Earth, and for planets with none.",
+            "constraints": {
+              "minimum": 1610
+            }
+          },
+          {
+            "name": "largest_moon",
+            "type": "string",
+            "description": "Largest moon by mean radius."
+          },
+          {
+            "name": "largest_moon_radius_km",
+            "type": "number",
+            "description": "Mean radius of the largest moon in kilometres.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": "planet"
+      }
+    },
+    {
+      "path": "data/moons-by-year.csv",
+      "name": "moons-by-year",
+      "title": "Known moons at the end of each year since 1610, by planet",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year. The latest one is still running.",
+            "constraints": {
+              "required": true,
+              "minimum": 1610
+            }
+          },
+          {
+            "name": "planet",
+            "type": "string",
+            "description": "Planet, the dwarf planet Pluto, or All.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "All",
+                "Earth",
+                "Mars",
+                "Jupiter",
+                "Saturn",
+                "Uranus",
+                "Neptune",
+                "Pluto"
+              ]
+            }
+          },
+          {
+            "name": "new_moons",
+            "type": "integer",
+            "description": "Moons that became known that year: announced then, or discovered then if no circular is cited.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "known_moons",
+            "type": "integer",
+            "description": "Moons known by the end of the year, on today's list. Earth's Moon is counted throughout.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "first_seen",
+            "type": "integer",
+            "description": "Moons whose discovery year, as JPL gives it, is this year, whenever they were announced.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "planet"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "moons-per-planet",
+      "title": "Saturn has 293 of the 461 known moons",
+      "description": "Known moons of each planet and of the dwarf planet Pluto. Saturn has 293, almost twice as many as all the others put together. Jupiter comes second with 115, then Uranus with 29 and Neptune with 16. Mercury and Venus have none. Most of Saturn's and Jupiter's are small, far out and still without a name.",
+      "resources": [
+        "moons-by-planet"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.moons)",
+            "as": "v"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "planet",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false
+            }
+          },
+          "x": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Known moons",
+            "scale": {
+              "domain": [
+                0,
+                320
+              ],
+              "nice": false
+            },
+            "axis": {
+              "format": "d",
+              "tickCount": 6,
+              "grid": false
+            }
+          }
+        },
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.planet == 'Saturn'",
+                  "value": "#111827"
+                },
+                "value": "#8b929d"
+              },
+              "tooltip": [
+                {
+                  "field": "planet",
+                  "title": "Planet"
+                },
+                {
+                  "field": "v",
+                  "title": "Known moons",
+                  "format": "d"
+                },
+                {
+                  "field": "largest_moon",
+                  "title": "Largest moon"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "known-moons-since-1610",
+      "title": "The number of known moons has more than doubled since 2022",
+      "description": "Moons known by the end of each year since Galileo found Jupiter's four largest in 1610. There were 61 before better cameras began finding small, distant ones in 1997, 214 at the end of 2022 and 461 now. Saturn alone gained 128 in March 2025. Moons count from the year they were announced, where that is recorded.",
+      "resources": [
+        "moons-by-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "filter": "indexof(['All','Saturn','Jupiter'], datum.planet) >= 0"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.known_moons)",
+            "as": "n"
+          },
+          {
+            "calculate": "datum.planet == 'All' ? 'All planets and Pluto' : datum.planet",
+            "as": "g"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "calculate": "(datum.planet == 'All' ? 'All' : datum.planet) + ' ' + datum.n",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d",
+              "values": [
+                1610,
+                1650,
+                1700,
+                1750,
+                1800,
+                1850,
+                1900,
+                1950,
+                2000
+              ],
+              "grid": false,
+              "domain": false
+            },
+            "scale": {
+              "domain": [
+                1610,
+                2075
+              ],
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "n",
+            "type": "quantitative",
+            "title": "Known moons",
+            "scale": {
+              "domain": [
+                0,
+                480
+              ],
+              "nice": false
+            },
+            "axis": {
+              "tickCount": 5
+            }
+          },
+          "color": {
+            "field": "g",
+            "type": "nominal",
+            "legend": null,
+            "scale": {
+              "domain": [
+                "All planets and Pluto",
+                "Saturn",
+                "Jupiter"
+              ],
+              "range": [
+                "#111827",
+                "#2563eb",
+                "#8b929d"
+              ]
+            }
+          }
+        },
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "interpolate": "step-after",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "g",
+                  "title": "Moons of"
+                },
+                {
+                  "field": "n",
+                  "title": "Known moons",
+                  "format": "d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "fontSize": 13
+            },
+            "encoding": {
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

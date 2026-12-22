@@ -1,0 +1,10 @@
+planet,type,moons,named_moons,moons_with_size,first_discovered,largest_moon,largest_moon_radius_km
+Mercury,planet,0,0,0,,,
+Venus,planet,0,0,0,,,
+Earth,planet,1,1,1,,Moon,1737.4
+Mars,planet,2,2,2,1877,Phobos,11.08
+Jupiter,planet,115,57,9,1610,Ganymede,2631.20
+Saturn,planet,293,63,16,1655,Titan,2574.76
+Uranus,planet,29,27,5,1787,Titania,788.9
+Neptune,planet,16,14,8,1846,Triton,1352.60
+Pluto,dwarf planet,5,5,5,1978,Charon,606.0
