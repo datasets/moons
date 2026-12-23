@@ -4,7 +4,7 @@ Updated monthly from NASA's Jet Propulsion Laboratory (JPL) (see Upkeep).
 
 ## What stands out
 
-- **Saturn is far ahead.** It has 293 moons, almost twice as many as all the other planets and Pluto put together. Jupiter has 115, Uranus 29 and Neptune 16.
+- **Saturn is far ahead.** It has 293 moons, far more than all the other planets and Pluto put together. Jupiter has 115, Uranus 29 and Neptune 16.
 - **One announcement added 128.** All of them are Saturn's, and they came out in March 2025. Another 37 have followed in 2026, 19 at Saturn and 18 at Jupiter.
 - **Many were photographed long before anyone could be sure of them.** Of the moons announced since 2023, 55 date from images taken in 2007 or earlier.
 - **Most have no name.** Only 169 of the 461 do. The rest go by labels such as S/2023 S1.
