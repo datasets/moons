@@ -1,7 +1,7 @@
 {
   "name": "moons",
   "title": "Moons of the Solar System",
-  "description": "Every known moon of the planets and Pluto: discovery year, discoverers, size, density and orbit. There are about 460, more than twice as many as in 2022, and Saturn has almost two in three.",
+  "description": "The planets and Pluto have about 460 known moons, more than twice as many as in 2022, and Saturn has almost two in three of them. Every known moon, with discovery year, discoverers, size, density and orbit.",
   "keywords": [
     "moons of the solar system",
     "list of moons",
@@ -416,7 +416,7 @@
     {
       "name": "moons-per-planet",
       "title": "Saturn has 293 of the 461 known moons of the planets and Pluto",
-      "description": "Known moons of each planet and of the dwarf planet Pluto. Saturn has 293, almost twice as many as all the others put together. Jupiter comes second with 115, then Uranus with 29 and Neptune with 16. Mercury and Venus have none. Moons of asteroids and of other dwarf planets are not counted. Most of Saturn's and Jupiter's still have no name.",
+      "description": "Known moons of each planet and of the dwarf planet Pluto. Saturn has 293, far more than all the others put together. Jupiter comes second with 115, then Uranus with 29 and Neptune with 16. Mercury and Venus have none. Moons of asteroids and of other dwarf planets are not counted. Most of Saturn's and Jupiter's still have no name.",
       "resources": [
         "moons-by-planet"
       ],
