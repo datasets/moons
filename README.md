@@ -1,4 +1,4 @@
-There are 461 known moons in orbit around the planets and Pluto, and 247 of them were announced after the end of 2022. This dataset lists every one, with its planet, name or provisional label, the year it was found, who found it and its orbit, plus a size for the 46 that JPL gives one for, and a density for some of those.
+There are 461 known moons around the planets and Pluto (December 2026). Saturn has 293, Jupiter 115, Uranus 29, Neptune 16, Pluto 5, Mars 2 and Earth 1; Mercury and Venus have none. This dataset lists every one, with its planet, name or provisional label, the year it was found, who found it and its orbit, plus a size for the 46 that JPL gives one for, and a density for some of those. More than half, 247, were announced after the end of 2022.
 
 Updated monthly from NASA's Jet Propulsion Laboratory (JPL) (see Upkeep).
 
